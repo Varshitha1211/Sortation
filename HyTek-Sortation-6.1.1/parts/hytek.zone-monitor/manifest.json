@@ -1,0 +1,43 @@
+{
+  "id": "hytek.zone-monitor",
+  "name": "Cargo count zone",
+  "category": "Equipment",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "products",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "zone": {
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "length"
+            },
+            {
+              "axis": 1,
+              "param": "height"
+            },
+            {
+              "axis": 2,
+              "param": "width"
+            }
+          ]
+        }
+      }
+    ],
+    "joints": []
+  }
+}

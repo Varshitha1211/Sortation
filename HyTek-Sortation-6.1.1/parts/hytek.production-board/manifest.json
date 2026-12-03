@@ -1,0 +1,474 @@
+{
+  "id": "hytek.production-board",
+  "name": "Live production and status board",
+  "category": "Equipment",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "panel",
+        "shape": {
+          "kind": "box",
+          "size": [
+            2.8,
+            2.3,
+            0.11
+          ]
+        },
+        "offset": [
+          0,
+          1.15,
+          0
+        ],
+        "color": [
+          0.025,
+          0.059,
+          0.083
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "title",
+        "shape": {
+          "kind": "label",
+          "text": "HYTEK SORTATION",
+          "size": [
+            2.4,
+            0.21875
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          0,
+          2.08,
+          0.066
+        ]
+      },
+      {
+        "name": "loadedlabel",
+        "shape": {
+          "kind": "label",
+          "text": "Loaded / truck",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          1.81,
+          0.065
+        ]
+      },
+      {
+        "name": "loaded",
+        "shape": {
+          "kind": "label",
+          "textFrom": "loaded",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          1.81,
+          0.065
+        ]
+      },
+      {
+        "name": "transitlabel",
+        "shape": {
+          "kind": "label",
+          "text": "On conveyors / in grip",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          1.622,
+          0.065
+        ]
+      },
+      {
+        "name": "transit",
+        "shape": {
+          "kind": "label",
+          "textFrom": "transit",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          1.622,
+          0.065
+        ]
+      },
+      {
+        "name": "sortedlabel",
+        "shape": {
+          "kind": "label",
+          "text": "Sorted by lane",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          1.434,
+          0.065
+        ]
+      },
+      {
+        "name": "sorted",
+        "shape": {
+          "kind": "label",
+          "textFrom": "sorted",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          1.434,
+          0.065
+        ]
+      },
+      {
+        "name": "toteslabel",
+        "shape": {
+          "kind": "label",
+          "text": "In containers",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          1.246,
+          0.065
+        ]
+      },
+      {
+        "name": "totes",
+        "shape": {
+          "kind": "label",
+          "textFrom": "totes",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          1.246,
+          0.065
+        ]
+      },
+      {
+        "name": "inventorylabel",
+        "shape": {
+          "kind": "label",
+          "text": "Stored / utilisation",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          1.058,
+          0.065
+        ]
+      },
+      {
+        "name": "inventory",
+        "shape": {
+          "kind": "label",
+          "textFrom": "inventory",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          1.058,
+          0.065
+        ]
+      },
+      {
+        "name": "speedlabel",
+        "shape": {
+          "kind": "label",
+          "text": "Speed / rate",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          0.8700000000000001,
+          0.065
+        ]
+      },
+      {
+        "name": "speed",
+        "shape": {
+          "kind": "label",
+          "textFrom": "speed",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          0.8700000000000001,
+          0.065
+        ]
+      },
+      {
+        "name": "robotslabel",
+        "shape": {
+          "kind": "label",
+          "text": "Dock / storage robot",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          0.6819999999999999,
+          0.065
+        ]
+      },
+      {
+        "name": "robots",
+        "shape": {
+          "kind": "label",
+          "textFrom": "robots",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          0.6819999999999999,
+          0.065
+        ]
+      },
+      {
+        "name": "statelabel",
+        "shape": {
+          "kind": "label",
+          "text": "Operator / fault / exception",
+          "size": [
+            1.24,
+            0.10749999999999998
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          0.494,
+          0.065
+        ]
+      },
+      {
+        "name": "state",
+        "shape": {
+          "kind": "label",
+          "textFrom": "state",
+          "size": [
+            1.24,
+            0.11499999999999999
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          0.494,
+          0.065
+        ]
+      },
+      {
+        "name": "scanlabel",
+        "shape": {
+          "kind": "label",
+          "text": "Scan eye / raw range",
+          "size": [
+            1.24,
+            0.105
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          0.3,
+          0.065
+        ]
+      },
+      {
+        "name": "scan",
+        "shape": {
+          "kind": "label",
+          "textFrom": "scan",
+          "size": [
+            1.24,
+            0.109
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          0.3,
+          0.065
+        ]
+      },
+      {
+        "name": "outputslabel",
+        "shape": {
+          "kind": "label",
+          "text": "Diverters / blade stops",
+          "size": [
+            1.24,
+            0.105
+          ],
+          "color": [
+            0.03,
+            0.055,
+            0.075
+          ]
+        },
+        "offset": [
+          -0.69,
+          0.12,
+          0.065
+        ]
+      },
+      {
+        "name": "outputs",
+        "shape": {
+          "kind": "label",
+          "textFrom": "outputs",
+          "size": [
+            1.24,
+            0.109
+          ],
+          "color": [
+            0.035,
+            0.16,
+            0.11
+          ]
+        },
+        "offset": [
+          0.64,
+          0.12,
+          0.065
+        ]
+      }
+    ],
+    "joints": []
+  }
+}

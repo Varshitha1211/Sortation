@@ -1,0 +1,100 @@
+{
+  "name": "Emergency stop, retained load and controlled restart",
+  "duration": 69,
+  "inputs": [
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 38,
+      "tag": "%IX0.2",
+      "value": false
+    },
+    {
+      "at": 39.1,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 39.4,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 40.3,
+      "tag": "%IX0.2",
+      "value": true
+    },
+    {
+      "at": 41.7,
+      "tag": "ResetButton",
+      "value": true
+    },
+    {
+      "at": 42.02,
+      "tag": "ResetButton",
+      "value": false
+    },
+    {
+      "at": 43.3,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 43.68,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "checks": [
+    {
+      "tag": "StoreHeld",
+      "equals": true,
+      "at": 37.85
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 5,
+      "always": true,
+      "from": 38.1,
+      "until": 41.6
+    },
+    {
+      "tag": "StoreHeld",
+      "equals": true,
+      "always": true,
+      "from": 38.1,
+      "until": 41.6
+    },
+    {
+      "tag": "StoreEnable",
+      "equals": false,
+      "always": true,
+      "from": 38.1,
+      "until": 45.1
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 2,
+      "eventually": true,
+      "from": 45.1
+    },
+    {
+      "tag": "StoredProducts",
+      "min": 1,
+      "eventually": true
+    },
+    {
+      "tag": "FaultCode",
+      "equals": 0,
+      "always": true
+    }
+  ]
+}

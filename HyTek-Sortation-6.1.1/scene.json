@@ -1,0 +1,2633 @@
+{
+  "version": 4,
+  "parts": [
+    {
+      "id": "bld_1",
+      "name": "Building",
+      "locked": true,
+      "type": "building",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationY": 0,
+      "params": {
+        "lengthSections": 5,
+        "widthSections": 4,
+        "heightSections": 1,
+        "columnSpacing": 0,
+        "rules": [
+          {
+            "wall": "B",
+            "run": 1,
+            "gap": 1,
+            "count": 2,
+            "start": 1,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "B",
+            "run": 1,
+            "gap": 1,
+            "count": 2,
+            "start": 24,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "A",
+            "run": 1,
+            "gap": 2,
+            "count": 2,
+            "start": 32,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "A",
+            "run": 1,
+            "gap": 2,
+            "count": 2,
+            "start": 28,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "dock_door",
+            "run": 1,
+            "gap": 1,
+            "count": 1,
+            "start": 2,
+            "doorCount": 2,
+            "trailer": false
+          }
+        ],
+        "floorVisible": true,
+        "wallsVisible": true,
+        "roofVisible": true,
+        "brightness": 1,
+        "backgroundColor": "#9fb1c4",
+        "openDoors": [
+          "2:0"
+        ]
+      }
+    },
+    {
+      "id": "arriving-trailer",
+      "name": "Parked inbound trailer",
+      "type": "part",
+      "packageId": "hytek.inbound-trailer",
+      "position": [
+        -2.25,
+        -1.62,
+        -26.16
+      ],
+      "rotationY": 3.141592653589793,
+      "params": {
+        "parkAngle": 1.954768735,
+        "openTag": "TrailerDoorOpen",
+        "readyTag": "TrailerReady"
+      }
+    },
+    {
+      "id": "hytek-load-01",
+      "name": "Truck 01 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -3.13,
+        0.127,
+        -20.7
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.3,
+        "width": 0.3,
+        "height": 0.24,
+        "mass": 2,
+        "color": "#d6ab7e"
+      }
+    },
+    {
+      "id": "hytek-load-02",
+      "name": "Truck 02 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.69,
+        0.202,
+        -20.7
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.34,
+        "width": 0.34,
+        "height": 0.39,
+        "mass": 4,
+        "color": "#bc996f"
+      }
+    },
+    {
+      "id": "hytek-load-03",
+      "name": "Truck 03 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.25,
+        0.277,
+        -20.7
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.37,
+        "width": 0.37,
+        "height": 0.54,
+        "mass": 8,
+        "color": "#d0b08d"
+      }
+    },
+    {
+      "id": "hytek-load-04",
+      "name": "Truck 04 | cylinder",
+      "type": "part",
+      "packageId": "hytek.cylinder",
+      "position": [
+        -1.81,
+        0.192,
+        -20.7
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 4.5,
+        "color": "#6092ad"
+      }
+    },
+    {
+      "id": "hytek-load-05",
+      "name": "Truck 05 | stepped",
+      "type": "part",
+      "packageId": "hytek.stepped-parcel",
+      "position": [
+        -1.37,
+        0.257,
+        -20.7
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 6,
+        "color": "#aa935d"
+      }
+    },
+    {
+      "id": "hytek-load-06",
+      "name": "Truck 06 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -3.13,
+        0.127,
+        -21.18
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.3,
+        "width": 0.3,
+        "height": 0.24,
+        "mass": 2,
+        "color": "#d6ab7e"
+      }
+    },
+    {
+      "id": "hytek-load-07",
+      "name": "Truck 07 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.69,
+        0.202,
+        -21.18
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.34,
+        "width": 0.34,
+        "height": 0.39,
+        "mass": 4,
+        "color": "#bc996f"
+      }
+    },
+    {
+      "id": "hytek-load-08",
+      "name": "Truck 08 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.25,
+        0.277,
+        -21.18
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.37,
+        "width": 0.37,
+        "height": 0.54,
+        "mass": 8,
+        "color": "#d0b08d"
+      }
+    },
+    {
+      "id": "hytek-load-09",
+      "name": "Truck 09 | cylinder",
+      "type": "part",
+      "packageId": "hytek.cylinder",
+      "position": [
+        -1.81,
+        0.192,
+        -21.18
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 4.5,
+        "color": "#6092ad"
+      }
+    },
+    {
+      "id": "hytek-load-10",
+      "name": "Truck 10 | stepped",
+      "type": "part",
+      "packageId": "hytek.stepped-parcel",
+      "position": [
+        -1.37,
+        0.257,
+        -21.18
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 6,
+        "color": "#aa935d"
+      }
+    },
+    {
+      "id": "hytek-load-11",
+      "name": "Truck 11 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -3.13,
+        0.127,
+        -21.66
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.3,
+        "width": 0.3,
+        "height": 0.24,
+        "mass": 2,
+        "color": "#d6ab7e"
+      }
+    },
+    {
+      "id": "hytek-load-12",
+      "name": "Truck 12 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.69,
+        0.202,
+        -21.66
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.34,
+        "width": 0.34,
+        "height": 0.39,
+        "mass": 4,
+        "color": "#bc996f"
+      }
+    },
+    {
+      "id": "hytek-load-13",
+      "name": "Truck 13 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.25,
+        0.277,
+        -21.66
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.37,
+        "width": 0.37,
+        "height": 0.54,
+        "mass": 8,
+        "color": "#d0b08d"
+      }
+    },
+    {
+      "id": "hytek-load-14",
+      "name": "Truck 14 | cylinder",
+      "type": "part",
+      "packageId": "hytek.cylinder",
+      "position": [
+        -1.81,
+        0.192,
+        -21.66
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 4.5,
+        "color": "#6092ad"
+      }
+    },
+    {
+      "id": "hytek-load-15",
+      "name": "Truck 15 | stepped",
+      "type": "part",
+      "packageId": "hytek.stepped-parcel",
+      "position": [
+        -1.37,
+        0.257,
+        -21.66
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 6,
+        "color": "#aa935d"
+      }
+    },
+    {
+      "id": "hytek-load-16",
+      "name": "Truck 16 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -3.13,
+        0.127,
+        -22.14
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.3,
+        "width": 0.3,
+        "height": 0.24,
+        "mass": 2,
+        "color": "#d6ab7e"
+      }
+    },
+    {
+      "id": "hytek-load-17",
+      "name": "Truck 17 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.69,
+        0.202,
+        -22.14
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.34,
+        "width": 0.34,
+        "height": 0.39,
+        "mass": 4,
+        "color": "#bc996f"
+      }
+    },
+    {
+      "id": "hytek-load-18",
+      "name": "Truck 18 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.25,
+        0.277,
+        -22.14
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.37,
+        "width": 0.37,
+        "height": 0.54,
+        "mass": 8,
+        "color": "#d0b08d"
+      }
+    },
+    {
+      "id": "hytek-load-19",
+      "name": "Truck 19 | cylinder",
+      "type": "part",
+      "packageId": "hytek.cylinder",
+      "position": [
+        -1.81,
+        0.192,
+        -22.14
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 4.5,
+        "color": "#6092ad"
+      }
+    },
+    {
+      "id": "hytek-load-20",
+      "name": "Truck 20 | stepped",
+      "type": "part",
+      "packageId": "hytek.stepped-parcel",
+      "position": [
+        -1.37,
+        0.257,
+        -22.14
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 6,
+        "color": "#aa935d"
+      }
+    },
+    {
+      "id": "hytek-load-21",
+      "name": "Truck 21 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -3.13,
+        0.127,
+        -22.62
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.3,
+        "width": 0.3,
+        "height": 0.24,
+        "mass": 2,
+        "color": "#d6ab7e"
+      }
+    },
+    {
+      "id": "hytek-load-22",
+      "name": "Truck 22 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.69,
+        0.202,
+        -22.62
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.34,
+        "width": 0.34,
+        "height": 0.39,
+        "mass": 4,
+        "color": "#bc996f"
+      }
+    },
+    {
+      "id": "hytek-load-23",
+      "name": "Truck 23 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.25,
+        0.277,
+        -22.62
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.37,
+        "width": 0.37,
+        "height": 0.54,
+        "mass": 8,
+        "color": "#d0b08d"
+      }
+    },
+    {
+      "id": "hytek-load-24",
+      "name": "Truck 24 | cylinder",
+      "type": "part",
+      "packageId": "hytek.cylinder",
+      "position": [
+        -1.81,
+        0.192,
+        -22.62
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 4.5,
+        "color": "#6092ad"
+      }
+    },
+    {
+      "id": "hytek-load-25",
+      "name": "Truck 25 | stepped",
+      "type": "part",
+      "packageId": "hytek.stepped-parcel",
+      "position": [
+        -1.37,
+        0.257,
+        -22.62
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 6,
+        "color": "#aa935d"
+      }
+    },
+    {
+      "id": "hytek-load-26",
+      "name": "Truck 26 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -3.13,
+        0.127,
+        -23.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.3,
+        "width": 0.3,
+        "height": 0.24,
+        "mass": 2,
+        "color": "#d6ab7e"
+      }
+    },
+    {
+      "id": "hytek-load-27",
+      "name": "Truck 27 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.69,
+        0.202,
+        -23.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.34,
+        "width": 0.34,
+        "height": 0.39,
+        "mass": 4,
+        "color": "#bc996f"
+      }
+    },
+    {
+      "id": "hytek-load-28",
+      "name": "Truck 28 | carton",
+      "type": "part",
+      "packageId": "oip.box",
+      "position": [
+        -2.25,
+        0.277,
+        -23.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 0.37,
+        "width": 0.37,
+        "height": 0.54,
+        "mass": 8,
+        "color": "#d0b08d"
+      }
+    },
+    {
+      "id": "hytek-load-29",
+      "name": "Truck 29 | cylinder",
+      "type": "part",
+      "packageId": "hytek.cylinder",
+      "position": [
+        -1.81,
+        0.192,
+        -23.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 4.5,
+        "color": "#6092ad"
+      }
+    },
+    {
+      "id": "hytek-load-30",
+      "name": "Truck 30 | stepped",
+      "type": "part",
+      "packageId": "hytek.stepped-parcel",
+      "position": [
+        -1.37,
+        0.257,
+        -23.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 6,
+        "color": "#aa935d"
+      }
+    },
+    {
+      "id": "induction",
+      "name": "Induction roller table",
+      "type": "part",
+      "packageId": "oip.roller-conveyor",
+      "position": [
+        -2.25,
+        1,
+        -18.22
+      ],
+      "rotationY": -1.5707963267948966,
+      "params": {
+        "length": 1.36,
+        "width": 0.92,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardHeight": 0.15,
+        "guardOpenings": [],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "InductionRun",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "sort-bed",
+      "name": "Main sortation rollers",
+      "type": "part",
+      "packageId": "oip.roller-conveyor",
+      "position": [
+        -2.25,
+        1,
+        -10.596
+      ],
+      "rotationY": -1.5707963267948966,
+      "params": {
+        "length": 9.568,
+        "width": 0.92,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1.25,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardHeight": 0.15,
+        "guardOpenings": [
+          [
+            1.8,
+            2.76,
+            -1
+          ],
+          [
+            5.55,
+            6.51,
+            -1
+          ]
+        ],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "MainRun",
+        "runningTag": "MainRunning",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "MainVelocityRaw",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "classify",
+      "name": "Overhead height range sensor",
+      "type": "part",
+      "packageId": "sortation.overhead-eye",
+      "position": [
+        -2.25,
+        1.75,
+        -14.79
+      ],
+      "rotationY": 0,
+      "params": {
+        "presentTag": "",
+        "distanceTag": "%ID20"
+      }
+    },
+    {
+      "id": "classify-post",
+      "name": "Carton height laser support",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -2.92,
+        0,
+        -14.79
+      ],
+      "rotationY": 0,
+      "params": {
+        "shape": "box",
+        "length": 0.065,
+        "width": 0.075,
+        "height": 1.82,
+        "sides": 20,
+        "color": "#586775",
+        "solid": true
+      }
+    },
+    {
+      "id": "classify-arm",
+      "name": "Carton height laser bracket",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -2.585,
+        1.785,
+        -14.79
+      ],
+      "rotationY": 0,
+      "params": {
+        "shape": "box",
+        "length": 0.67,
+        "width": 0.06,
+        "height": 0.055,
+        "sides": 20,
+        "color": "#586775",
+        "solid": true
+      }
+    },
+    {
+      "id": "diverter-1",
+      "name": "Diverter 1 - Small cartons",
+      "type": "part",
+      "packageId": "oip.diverter",
+      "position": [
+        -3.8235,
+        0.8,
+        -13.1
+      ],
+      "rotationY": -1.570796,
+      "params": {
+        "extendedTag": "Diverter1Extended",
+        "diverted": false,
+        "divertTime": 0.6,
+        "divertDistance": 1.35,
+        "standHeight": 0.8,
+        "tag": "%QX3.0"
+      }
+    },
+    {
+      "id": "diverter-eye-1",
+      "name": "Diverter 1 position eye",
+      "type": "part",
+      "packageId": "sortation.overhead-eye",
+      "position": [
+        -2.25,
+        1.62,
+        -13.08
+      ],
+      "rotationY": 0,
+      "params": {
+        "presentTag": "Position1",
+        "distanceTag": ""
+      }
+    },
+    {
+      "id": "diverter-eye-1-post",
+      "name": "Diverter 1 position eye support",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -2.92,
+        0,
+        -13.64
+      ],
+      "rotationY": 0,
+      "params": {
+        "shape": "box",
+        "length": 0.065,
+        "width": 0.075,
+        "height": 1.6900000000000002,
+        "sides": 20,
+        "color": "#586775",
+        "solid": true
+      }
+    },
+    {
+      "id": "diverter-eye-1-arm",
+      "name": "Diverter 1 position eye bracket",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -2.585,
+        1.655,
+        -13.36
+      ],
+      "rotationY": -0.6962045508057152,
+      "params": {
+        "shape": "box",
+        "length": 0.8732124598286491,
+        "width": 0.06,
+        "height": 0.055,
+        "sides": 20,
+        "color": "#586775",
+        "solid": true
+      }
+    },
+    {
+      "id": "lane-1",
+      "name": "Small carton lane",
+      "type": "part",
+      "packageId": "oip.roller-conveyor",
+      "position": [
+        -0.1525,
+        1,
+        -13.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 3.265,
+        "width": 0.9,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1.25,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardHeight": 0.15,
+        "guardOpenings": [],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "LaneRun",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "diverter-2",
+      "name": "Diverter 2 - Medium cartons",
+      "type": "part",
+      "packageId": "oip.diverter",
+      "position": [
+        -3.8235,
+        0.8,
+        -9.35
+      ],
+      "rotationY": -1.570796,
+      "params": {
+        "extendedTag": "Diverter2Extended",
+        "diverted": false,
+        "divertTime": 0.6,
+        "divertDistance": 1.35,
+        "standHeight": 0.8,
+        "tag": "%QX3.1"
+      }
+    },
+    {
+      "id": "diverter-eye-2",
+      "name": "Diverter 2 position eye",
+      "type": "part",
+      "packageId": "sortation.overhead-eye",
+      "position": [
+        -2.25,
+        1.62,
+        -9.33
+      ],
+      "rotationY": 0,
+      "params": {
+        "presentTag": "Position2",
+        "distanceTag": ""
+      }
+    },
+    {
+      "id": "diverter-eye-2-post",
+      "name": "Diverter 2 position eye support",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -2.92,
+        0,
+        -9.89
+      ],
+      "rotationY": 0,
+      "params": {
+        "shape": "box",
+        "length": 0.065,
+        "width": 0.075,
+        "height": 1.6900000000000002,
+        "sides": 20,
+        "color": "#586775",
+        "solid": true
+      }
+    },
+    {
+      "id": "diverter-eye-2-arm",
+      "name": "Diverter 2 position eye bracket",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -2.585,
+        1.655,
+        -9.61
+      ],
+      "rotationY": -0.6962045508057152,
+      "params": {
+        "shape": "box",
+        "length": 0.8732124598286491,
+        "width": 0.06,
+        "height": 0.055,
+        "sides": 20,
+        "color": "#586775",
+        "solid": true
+      }
+    },
+    {
+      "id": "lane-2",
+      "name": "Medium carton lane",
+      "type": "part",
+      "packageId": "oip.roller-conveyor",
+      "position": [
+        -0.1525,
+        1,
+        -9.35
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 3.265,
+        "width": 0.9,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1.25,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardHeight": 0.15,
+        "guardOpenings": [],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "LaneRun",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "pack-stop-1",
+      "name": "Lane 1 packing stop",
+      "type": "part",
+      "packageId": "oip.blade-stop",
+      "position": [
+        0.88,
+        1,
+        -13.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "upTag": "Blade1Up",
+        "downTag": "Blade1Down",
+        "width": 0.9,
+        "active": false,
+        "raiseHeight": 0.18,
+        "airPressureHeight": 0.07,
+        "tag": "%QX4.0"
+      }
+    },
+    {
+      "id": "pack-eye-1",
+      "name": "Lane 1 packing eye",
+      "type": "part",
+      "packageId": "oip.diffuse-sensor",
+      "position": [
+        0.58,
+        0.98,
+        -13.607
+      ],
+      "rotationY": 0,
+      "params": {
+        "maxRange": 0.94,
+        "mode": "diffuse",
+        "showBeam": true,
+        "normallyClosed": false,
+        "mark": "",
+        "tag": "PackEye1"
+      }
+    },
+    {
+      "id": "pack-stop-2",
+      "name": "Lane 2 packing stop",
+      "type": "part",
+      "packageId": "oip.blade-stop",
+      "position": [
+        0.88,
+        1,
+        -9.35
+      ],
+      "rotationY": 0,
+      "params": {
+        "upTag": "Blade2Up",
+        "downTag": "Blade2Down",
+        "width": 0.9,
+        "active": false,
+        "raiseHeight": 0.18,
+        "airPressureHeight": 0.07,
+        "tag": "%QX5.0"
+      }
+    },
+    {
+      "id": "pack-eye-2",
+      "name": "Lane 2 packing eye",
+      "type": "part",
+      "packageId": "oip.diffuse-sensor",
+      "position": [
+        0.58,
+        0.98,
+        -9.857
+      ],
+      "rotationY": 0,
+      "params": {
+        "maxRange": 0.94,
+        "mode": "diffuse",
+        "showBeam": true,
+        "normallyClosed": false,
+        "mark": "",
+        "tag": "PackEye2"
+      }
+    },
+    {
+      "id": "pack-stop-3",
+      "name": "Lane 3 packing stop",
+      "type": "part",
+      "packageId": "oip.blade-stop",
+      "position": [
+        0.88,
+        1,
+        -4.06
+      ],
+      "rotationY": 0,
+      "params": {
+        "upTag": "Blade3Up",
+        "downTag": "Blade3Down",
+        "width": 0.92,
+        "active": false,
+        "raiseHeight": 0.18,
+        "airPressureHeight": 0.07,
+        "tag": "%QX6.0"
+      }
+    },
+    {
+      "id": "pack-eye-3",
+      "name": "Lane 3 packing eye",
+      "type": "part",
+      "packageId": "oip.diffuse-sensor",
+      "position": [
+        0.58,
+        0.98,
+        -4.577
+      ],
+      "rotationY": 0,
+      "params": {
+        "maxRange": 0.96,
+        "mode": "diffuse",
+        "showBeam": true,
+        "normallyClosed": false,
+        "mark": "",
+        "tag": "PackEye3"
+      }
+    },
+    {
+      "id": "tote-1",
+      "name": "Lane 1 bulk collection container",
+      "type": "part",
+      "packageId": "hytek.assisted-bulk-bin",
+      "position": [
+        2.08,
+        0.805,
+        -13.1
+      ],
+      "rotationY": 0,
+      "params": {
+        "countTag": "Bin1Count",
+        "pickTag": "Bin1Pick",
+        "presentTag": "Bin1Present",
+        "runTag": "ContainerRun"
+      }
+    },
+    {
+      "id": "rack-1",
+      "name": "Aisle 1 - 10 bays, 3 levels",
+      "type": "part",
+      "packageId": "hytek.storage-rack",
+      "position": [
+        13.4,
+        0,
+        -12.75
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 8.8,
+        "depth": 0.84,
+        "numShelves": 3,
+        "shelfSpacing": 0.78,
+        "enableAutoPoles": true,
+        "poleInterval": 0.88,
+        "shelfColor": "#939ba2",
+        "frameColor": "#23496f",
+        "beamColor": "#dc7927",
+        "aisle": "AISLE 01",
+        "locationLabels": true
+      }
+    },
+    {
+      "id": "tote-2",
+      "name": "Lane 2 bulk collection container",
+      "type": "part",
+      "packageId": "hytek.assisted-bulk-bin",
+      "position": [
+        2.08,
+        0.805,
+        -9.35
+      ],
+      "rotationY": 0,
+      "params": {
+        "countTag": "Bin2Count",
+        "pickTag": "Bin2Pick",
+        "presentTag": "Bin2Present",
+        "runTag": "ContainerRun"
+      }
+    },
+    {
+      "id": "rack-2",
+      "name": "Aisle 2 - 10 bays, 3 levels",
+      "type": "part",
+      "packageId": "hytek.storage-rack",
+      "position": [
+        13.4,
+        0,
+        -9.95
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 8.8,
+        "depth": 0.84,
+        "numShelves": 3,
+        "shelfSpacing": 0.78,
+        "enableAutoPoles": true,
+        "poleInterval": 0.88,
+        "shelfColor": "#939ba2",
+        "frameColor": "#23496f",
+        "beamColor": "#dc7927",
+        "aisle": "AISLE 02",
+        "locationLabels": true
+      }
+    },
+    {
+      "id": "tote-3",
+      "name": "Lane 3 bulk collection container",
+      "type": "part",
+      "packageId": "hytek.assisted-bulk-bin",
+      "position": [
+        2.08,
+        0.805,
+        -4.06
+      ],
+      "rotationY": 0,
+      "params": {
+        "countTag": "Bin3Count",
+        "pickTag": "Bin3Pick",
+        "presentTag": "Bin3Present",
+        "runTag": "ContainerRun"
+      }
+    },
+    {
+      "id": "rack-3",
+      "name": "Aisle 3 - 10 bays, 3 levels",
+      "type": "part",
+      "packageId": "hytek.storage-rack",
+      "position": [
+        13.4,
+        0,
+        -7.15
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 8.8,
+        "depth": 0.84,
+        "numShelves": 3,
+        "shelfSpacing": 0.78,
+        "enableAutoPoles": true,
+        "poleInterval": 0.88,
+        "shelfColor": "#939ba2",
+        "frameColor": "#23496f",
+        "beamColor": "#dc7927",
+        "aisle": "AISLE 03",
+        "locationLabels": true
+      }
+    },
+    {
+      "id": "rack-4",
+      "name": "Aisle 4 - 10 bays, 3 levels",
+      "type": "part",
+      "packageId": "hytek.storage-rack",
+      "position": [
+        13.4,
+        0,
+        -4.35
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 8.8,
+        "depth": 0.84,
+        "numShelves": 3,
+        "shelfSpacing": 0.78,
+        "enableAutoPoles": true,
+        "poleInterval": 0.88,
+        "shelfColor": "#939ba2",
+        "frameColor": "#23496f",
+        "beamColor": "#dc7927",
+        "aisle": "AISLE 04",
+        "locationLabels": true
+      }
+    },
+    {
+      "id": "operator-cabinet",
+      "name": "Sortation operator cabinet",
+      "type": "part",
+      "packageId": "oip.shape",
+      "position": [
+        -0.55,
+        0,
+        -17.45
+      ],
+      "rotationY": 0,
+      "params": {
+        "shape": "box",
+        "length": 0.64,
+        "width": 0.32,
+        "height": 1.42,
+        "sides": 20,
+        "color": "#384f65",
+        "solid": true
+      }
+    },
+    {
+      "id": "operator-start",
+      "name": "START button",
+      "type": "part",
+      "packageId": "oip.push-button",
+      "position": [
+        -0.75,
+        1.24,
+        -17.272
+      ],
+      "rotationY": 0,
+      "params": {
+        "emergencyStop": false,
+        "text": "START",
+        "buttonColor": "#16894a",
+        "momentary": true,
+        "startPressed": false,
+        "startStruck": false,
+        "normallyClosed": false,
+        "lampSource": "press",
+        "tag": "%IX0.0",
+        "lampTag": ""
+      }
+    },
+    {
+      "id": "operator-stop",
+      "name": "STOP button",
+      "type": "part",
+      "packageId": "oip.push-button",
+      "position": [
+        -0.55,
+        1.24,
+        -17.272
+      ],
+      "rotationY": 0,
+      "params": {
+        "emergencyStop": false,
+        "text": "STOP",
+        "buttonColor": "#ac2127",
+        "momentary": true,
+        "startPressed": false,
+        "startStruck": false,
+        "normallyClosed": false,
+        "lampSource": "press",
+        "tag": "%IX0.1",
+        "lampTag": ""
+      }
+    },
+    {
+      "id": "operator-estop",
+      "name": "E-STOP button",
+      "type": "part",
+      "packageId": "oip.push-button",
+      "position": [
+        -0.35000000000000003,
+        1.24,
+        -17.272
+      ],
+      "rotationY": 0,
+      "params": {
+        "emergencyStop": true,
+        "text": "E-STOP",
+        "buttonColor": "#b32423",
+        "momentary": true,
+        "startPressed": false,
+        "startStruck": false,
+        "normallyClosed": false,
+        "lampSource": "press",
+        "tag": "%IX0.2",
+        "lampTag": ""
+      }
+    },
+    {
+      "id": "operator-light",
+      "name": "Sortation status light",
+      "type": "part",
+      "packageId": "oip.stack-light",
+      "position": [
+        -0.55,
+        1.42,
+        -17.45
+      ],
+      "rotationY": 0,
+      "params": {
+        "segments": 3,
+        "value": 1,
+        "tag": "StatusLight"
+      }
+    },
+    {
+      "id": "large-lane-bend",
+      "name": "Large carton lane - 90? bend",
+      "type": "part",
+      "packageId": "oip.curved-roller-conveyor",
+      "position": [
+        -0.5,
+        1,
+        -5.81
+      ],
+      "rotationY": 3.141592653589793,
+      "params": {
+        "innerRadius": 1.29,
+        "width": 0.92,
+        "frameHeight": 0.17,
+        "sweepDeg": 90,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1.15,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "reverse": false,
+        "innerGuard": true,
+        "outerGuard": true,
+        "guardHeight": 0.15,
+        "guardHoles": [],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "MainRun",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "lane-3",
+      "name": "Large carton takeaway rollers",
+      "type": "part",
+      "packageId": "oip.roller-conveyor",
+      "position": [
+        0.491,
+        1,
+        -4.06
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 1.978,
+        "width": 0.92,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1.1,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardHeight": 0.15,
+        "guardOpenings": [],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "MainRun",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "dock-loader",
+      "name": "Dock telescopic unloader",
+      "type": "part",
+      "packageId": "hytek.dock-loader",
+      "position": [
+        -2.25,
+        0,
+        -19.42
+      ],
+      "rotationY": 0,
+      "params": {
+        "enableTag": "DockEnable",
+        "xTag": "DockX",
+        "travelTag": "DockTravel",
+        "heightTag": "DockHeight",
+        "reachTag": "DockReach",
+        "gripTag": "DockGrip",
+        "arrivedTag": "DockArrived",
+        "heldTag": "DockHeld",
+        "rangeTag": "DockRange",
+        "faultTag": "DockFault",
+        "homeHeight": 1.78,
+        "homeX": 2.1,
+        "homeTravel": 2.55
+      }
+    },
+    {
+      "id": "storage-crane",
+      "name": "Rack aisle stacker crane",
+      "type": "part",
+      "packageId": "hytek.asrs-stacker",
+      "position": [
+        0,
+        0,
+        -15.6
+      ],
+      "rotationY": 0,
+      "params": {
+        "enableTag": "StoreEnable",
+        "xTag": "StoreX",
+        "travelTag": "StoreTravel",
+        "heightTag": "StoreHeight",
+        "gripTag": "StoreGrip",
+        "arrivedTag": "StoreArrived",
+        "heldTag": "StoreHeld",
+        "faultTag": "StoreFault",
+        "xActualTag": "StoreActualX",
+        "travelActualTag": "StoreActualZ",
+        "heightActualTag": "StoreActualY",
+        "homeHeight": 3.75,
+        "homeX": 8,
+        "homeTravel": 2.5,
+        "reachTag": "StoreReach",
+        "reachActualTag": "StoreActualReach"
+      }
+    },
+    {
+      "id": "induct-follow",
+      "name": "Induction spacing rollers",
+      "type": "part",
+      "packageId": "oip.roller-conveyor",
+      "position": [
+        -2.25,
+        1,
+        -16.46
+      ],
+      "rotationY": -1.5707963267948966,
+      "params": {
+        "length": 2.16,
+        "width": 0.92,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardHeight": 0.15,
+        "guardOpenings": [],
+        "standHeight": 1,
+        "speedTag": "ConveyorRate",
+        "speedFpmTag": "",
+        "runTag": "InductionRun",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      }
+    },
+    {
+      "id": "induction-eye",
+      "name": "Induction occupied photo eye",
+      "type": "part",
+      "packageId": "oip.diffuse-sensor",
+      "position": [
+        -2.767,
+        0.98,
+        -18.45
+      ],
+      "rotationY": 1.570796,
+      "params": {
+        "maxRange": 0.96,
+        "mode": "diffuse",
+        "showBeam": true,
+        "normallyClosed": false,
+        "mark": "",
+        "tag": "%IX1.0"
+      }
+    },
+    {
+      "id": "scan-photo-eye",
+      "name": "Classification photo eye",
+      "type": "part",
+      "packageId": "oip.diffuse-sensor",
+      "position": [
+        -2.84,
+        0.985,
+        -14.86
+      ],
+      "rotationY": 1.5707963267948966,
+      "params": {
+        "maxRange": 1.14,
+        "mode": "diffuse",
+        "showBeam": true,
+        "normallyClosed": false,
+        "mark": "",
+        "tag": "ScanEye"
+      }
+    },
+    {
+      "id": "operator-reset",
+      "name": "RESET push button",
+      "type": "part",
+      "packageId": "oip.push-button",
+      "position": [
+        -0.72,
+        1.04,
+        -17.272
+      ],
+      "rotationY": 0,
+      "params": {
+        "emergencyStop": false,
+        "text": "RESET",
+        "buttonColor": "#2b79b2",
+        "momentary": true,
+        "startPressed": false,
+        "startStruck": false,
+        "normallyClosed": false,
+        "lampSource": "press",
+        "tag": "ResetButton",
+        "lampTag": ""
+      }
+    },
+    {
+      "id": "rack-sensor-1",
+      "name": "Aisle 1 bay occupancy",
+      "type": "part",
+      "packageId": "hytek.rack-monitor",
+      "position": [
+        13.4,
+        0,
+        -12.75
+      ],
+      "rotationY": 0,
+      "params": {
+        "level1Tag": "Aisle1Level1",
+        "level2Tag": "Aisle1Level2",
+        "level3Tag": "Aisle1Level3"
+      }
+    },
+    {
+      "id": "rack-sensor-2",
+      "name": "Aisle 2 bay occupancy",
+      "type": "part",
+      "packageId": "hytek.rack-monitor",
+      "position": [
+        13.4,
+        0,
+        -9.95
+      ],
+      "rotationY": 0,
+      "params": {
+        "level1Tag": "Aisle2Level1",
+        "level2Tag": "Aisle2Level2",
+        "level3Tag": "Aisle2Level3"
+      }
+    },
+    {
+      "id": "rack-sensor-3",
+      "name": "Aisle 3 bay occupancy",
+      "type": "part",
+      "packageId": "hytek.rack-monitor",
+      "position": [
+        13.4,
+        0,
+        -7.15
+      ],
+      "rotationY": 0,
+      "params": {
+        "level1Tag": "Aisle3Level1",
+        "level2Tag": "Aisle3Level2",
+        "level3Tag": "Aisle3Level3"
+      }
+    },
+    {
+      "id": "rack-sensor-4",
+      "name": "Aisle 4 bay occupancy",
+      "type": "part",
+      "packageId": "hytek.rack-monitor",
+      "position": [
+        13.4,
+        0,
+        -4.35
+      ],
+      "rotationY": 0,
+      "params": {
+        "level1Tag": "Aisle4Level1",
+        "level2Tag": "Aisle4Level2",
+        "level3Tag": "Aisle4Level3"
+      }
+    },
+    {
+      "id": "truck-inventory-zone",
+      "name": "Truck Inventory Zone",
+      "type": "part",
+      "packageId": "hytek.zone-monitor",
+      "position": [
+        -2.25,
+        0.58,
+        -22.44
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 2.29,
+        "height": 1.21,
+        "width": 4.6,
+        "countTag": "TruckRemaining"
+      }
+    },
+    {
+      "id": "material-on-conveyors",
+      "name": "Material On Conveyors",
+      "type": "part",
+      "packageId": "hytek.zone-monitor",
+      "position": [
+        -0.8,
+        1.33,
+        -11.27
+      ],
+      "rotationY": 0,
+      "params": {
+        "length": 4.3,
+        "height": 0.69,
+        "width": 15.22,
+        "countTag": "ConveyorProducts"
+      }
+    },
+    {
+      "id": "production-board",
+      "name": "HyTek live production dashboard",
+      "type": "part",
+      "packageId": "hytek.production-board",
+      "position": [
+        2.45,
+        0.03,
+        -17.17
+      ],
+      "rotationY": 0.34,
+      "params": {
+        "scan": "HmiScanEye",
+        "height": "HmiScanRange",
+        "divert1": "%QX3.0",
+        "divert2": "%QX3.1",
+        "blade1": "%QX4.0",
+        "blade2": "%QX5.0",
+        "blade3": "%QX6.0",
+        "initial": "InitialLoaded",
+        "truck": "HmiTruck",
+        "conveyor": "HmiConveyor",
+        "carried": "RobotProducts",
+        "small": "SmallSorted",
+        "medium": "MediumSorted",
+        "large": "LargeSorted",
+        "tote1": "HmiBin1",
+        "tote2": "HmiBin2",
+        "tote3": "HmiBin3",
+        "stored": "StoredProducts",
+        "utilization": "StorageUtilization",
+        "speed": "HmiActualSpeed",
+        "throughput": "Throughput",
+        "dock": "DockStage",
+        "store": "StorageStage",
+        "state": "OperatorState",
+        "fault": "FaultCode",
+        "exceptions": "Exceptions"
+      }
+    },
+    {
+      "id": "cartesian-gantry",
+      "type": "part",
+      "packageId": "hytek.cartesian-gantry",
+      "position": [
+        0,
+        0,
+        -15.6
+      ],
+      "rotationY": 0,
+      "params": {
+        "enableTag": "GantryEnable",
+        "xTag": "GantryX",
+        "travelTag": "GantryTravel",
+        "heightTag": "GantryHeight",
+        "gripTag": "GantryGrip",
+        "arrivedTag": "GantryArrived",
+        "heldTag": "GantryHeld",
+        "faultTag": "GantryFault",
+        "xActualTag": "GantryActualX",
+        "travelActualTag": "GantryActualZ",
+        "heightActualTag": "GantryActualY",
+        "homeHeight": 3.75,
+        "homeX": 2.44,
+        "homeTravel": 2.5,
+        "rangeTag": "GantryRange",
+        "gripWidth": 0.4
+      }
+    },
+    {
+      "id": "unloading-belt",
+      "type": "part",
+      "packageId": "hytek.telescopic-belt",
+      "position": [
+        -2.25,
+        1,
+        -19.15
+      ],
+      "rotationY": -1.5707963267948966,
+      "params": {
+        "enableTag": "UnloadEnable",
+        "runTag": "UnloadRun",
+        "speedTag": "ConveyorRate",
+        "positionTag": "UnloadDemand",
+        "actualTag": "UnloadActual",
+        "readyTag": "UnloadReady",
+        "loadTag": "UnloadLoaded",
+        "faultTag": "UnloadFault"
+      }
+    },
+    {
+      "id": "induction-nest-01",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        3.56,
+        0.82,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-01",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        3.56,
+        0.9235,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-02",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        4.34,
+        0.82,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-02",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        4.34,
+        0.9235,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-03",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.12,
+        0.82,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-03",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.12,
+        0.9235,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-04",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.9,
+        0.82,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-04",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.9,
+        0.9235,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-05",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        6.68,
+        0.82,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-05",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        6.68,
+        0.9235,
+        -13.3
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-06",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        3.56,
+        0.82,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-06",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        3.56,
+        0.9235,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-07",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        4.34,
+        0.82,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-07",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        4.34,
+        0.9235,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-08",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.12,
+        0.82,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-08",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.12,
+        0.9235,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-09",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.9,
+        0.82,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-09",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.9,
+        0.9235,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-10",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        6.68,
+        0.82,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-10",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        6.68,
+        0.9235,
+        -11.55
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-11",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        3.56,
+        0.82,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-11",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        3.56,
+        0.9235,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-12",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        4.34,
+        0.82,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-12",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        4.34,
+        0.9235,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-13",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.12,
+        0.82,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-13",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.12,
+        0.9235,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-14",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.9,
+        0.82,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-14",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.9,
+        0.9235,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-15",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        6.68,
+        0.82,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-15",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        6.68,
+        0.9235,
+        -9.8
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-16",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        3.56,
+        0.82,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-16",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        3.56,
+        0.9235,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-17",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        4.34,
+        0.82,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-17",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        4.34,
+        0.9235,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-18",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.12,
+        0.82,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-18",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.12,
+        0.9235,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-19",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.9,
+        0.82,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-19",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.9,
+        0.9235,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-20",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        6.68,
+        0.82,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-20",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        6.68,
+        0.9235,
+        -8.05
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-21",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        3.56,
+        0.82,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-21",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        3.56,
+        0.9235,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-22",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        4.34,
+        0.82,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-22",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        4.34,
+        0.9235,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-23",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.12,
+        0.82,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-23",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.12,
+        0.9235,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-24",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.9,
+        0.82,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-24",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.9,
+        0.9235,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-25",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        6.68,
+        0.82,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-25",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        6.68,
+        0.9235,
+        -6.300000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-26",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        3.56,
+        0.82,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-26",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        3.56,
+        0.9235,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-27",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        4.34,
+        0.82,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-27",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        4.34,
+        0.9235,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-28",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.12,
+        0.82,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-28",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.12,
+        0.9235,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-29",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        5.9,
+        0.82,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-29",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        5.9,
+        0.9235,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "induction-nest-30",
+      "type": "part",
+      "packageId": "hytek.tote-nest",
+      "position": [
+        6.68,
+        0.82,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {}
+    },
+    {
+      "id": "storage-tote-30",
+      "type": "part",
+      "packageId": "hytek.storage-tote",
+      "position": [
+        6.68,
+        0.9235,
+        -4.550000000000001
+      ],
+      "rotationY": 0,
+      "params": {
+        "mass": 2.4
+      }
+    },
+    {
+      "id": "tote-induction-control",
+      "type": "part",
+      "packageId": "hytek.tote-induction",
+      "position": [
+        0,
+        0,
+        -15.6
+      ],
+      "rotationY": 0,
+      "params": {
+        "selectTag": "NestIndex",
+        "joinTag": "SecureTote",
+        "readyTag": "ToteLoaded"
+      }
+    }
+  ],
+  "units": "metric"
+}

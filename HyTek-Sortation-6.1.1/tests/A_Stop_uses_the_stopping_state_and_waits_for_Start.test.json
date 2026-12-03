@@ -1,0 +1,69 @@
+{
+  "name": "A Stop uses the stopping state and waits for Start",
+  "duration": 17,
+  "inputs": [
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 3.15,
+      "tag": "%IX0.1",
+      "value": true
+    },
+    {
+      "at": 3.5,
+      "tag": "%IX0.1",
+      "value": false
+    },
+    {
+      "at": 6,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 6.4,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "checks": [
+    {
+      "tag": "OperatorState",
+      "equals": 3,
+      "eventually": true
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 0,
+      "always": true,
+      "from": 3.6,
+      "until": 6
+    },
+    {
+      "tag": "DockEnable",
+      "equals": false,
+      "always": true,
+      "from": 3.25,
+      "until": 7.9
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 2,
+      "eventually": true,
+      "from": 7.9
+    },
+    {
+      "tag": "DockHeld",
+      "equals": true,
+      "eventually": true,
+      "from": 8
+    }
+  ]
+}

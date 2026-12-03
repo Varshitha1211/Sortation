@@ -1,0 +1,192 @@
+{
+  "project": "HyTek Sortation - Modified 6.1.1",
+  "attribution": "Gantry Pick and Place by vinish.dev, CC BY 4.0. Geometry extracted and resized for OIP. Reused for the moving gantry and totes.",
+  "originalDimensionOrder": "X width, Y height, Z depth for original GLBs",
+  "sources": [
+    {
+      "assetName": "Vinish.Dev Gantry Pick and Place",
+      "sourcePage": "https://vinish.dev/free-3d-models/conveyors-and-factory-line#gantry-pick-and-place",
+      "originalDownloadUrl": "https://vinish-models.pages.dev/conveyors-and-factory-line/gantry-pick-and-place.glb",
+      "license": "CC-BY-4.0",
+      "licenseFile": "assets/robotics/licenses/CC-BY-4.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 1.94,
+        "y": 2.25,
+        "z": 1.24
+      },
+      "originalFile": "assets/robotics/source/gantry.glb",
+      "sha256": "71c6680ed9115d966a620d09b02b67be06cf64fb21430c59a42a063db9163bd3",
+      "packages": [
+        "hytek.cartesian-gantry",
+        "hytek.storage-tote"
+      ],
+      "modifications": "The source has one static mesh. Isolated the carriage, vacuum cups and one tote from material and triangle groups. Resized and re-centred the rigid components. Added three native OIP prismatic servos and dimensioned tote colliders.",
+      "validation": "Independent gantry fixture confirmed vacuum capture, physical transfer and release into the tote. Tote pickup and 120 shelf placements verified in the stacker fixtures."
+    },
+    {
+      "assetName": "3D Assets two-metre powered belt",
+      "sourcePage": "https://3dassets.dev/assets/parcel-depot-and-sorting-hall-parcel-depot-and-sorting-97c2fdc9",
+      "originalDownloadUrl": "https://cdn.3dassets.dev/assets/34784/v1/model.glb",
+      "license": "CC0-1.0",
+      "licenseFile": "assets/robotics/licenses/CC0-1.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 1.19,
+        "y": 0.82,
+        "z": 2
+      },
+      "originalFile": "assets/robotics/source/belt.glb",
+      "sha256": "6b733059fe8d296b711afe5814f9f31401f1518de05fe8566c87cbf0c9b5684d",
+      "packages": [
+        "hytek.telescopic-belt"
+      ],
+      "modifications": "Isolated and resized the belt frame, deck, side rails and drums. Mounted them on an upstream prismatic OIP joint; authored a moving powered collider and a fixed discharge. The source drum clip is not used.",
+      "validation": "Independent belt fixture confirmed extension feedback, out-of-range fault, physical load detection and handoff to a running roller."
+    },
+    {
+      "assetName": "3D Assets box lorry trailer",
+      "sourcePage": "https://3dassets.dev/assets/parcel-depot-and-sorting-hall-parcel-depot-and-sorting-709bf064",
+      "originalDownloadUrl": "https://cdn.3dassets.dev/assets/34807/v1/model.glb",
+      "license": "CC0-1.0",
+      "licenseFile": "assets/robotics/licenses/CC0-1.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 2.628,
+        "y": 3.98,
+        "z": 8.45
+      },
+      "originalFile": "assets/robotics/source/trailer.glb",
+      "sha256": "49beb0fec5ad90803fc0c65bebe3f75211809e7595be3d87c2468f567bcceaeb",
+      "packages": [
+        "hytek.inbound-trailer"
+      ],
+      "modifications": "Retained both rear-door subtrees, transferred their original pivots and opening angle into two revolute OIP joints, and fitted the body to the dock. Added floor and door colliders. Replaced the solid cargo-body and livery meshes with thin side, front and floor panels so the open bay and preloaded products are visible from the dock.",
+      "validation": "Independent trailer fixture confirmed retention of authored cargo. Door joint positions and position changes are checked independently."
+    },
+    {
+      "assetName": "tevy semi truck and trailer, version 1 LOD2",
+      "sourcePage": "https://tevy.dev/models/semi-truck",
+      "originalDownloadUrl": "https://tevy.dev/models/semi-truck/v1/lod2.glb",
+      "license": "CC0-1.0",
+      "licenseFile": "assets/robotics/licenses/CC0-1.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 3.27,
+        "y": 4.21,
+        "z": 20.03
+      },
+      "originalFile": "assets/robotics/source/tractor-source.glb",
+      "sha256": "7886effedc2fda3c1477523c54a39d3e19ed9ab32f22ffeb4f82d918648046aa",
+      "packages": [
+        "hytek.inbound-trailer"
+      ],
+      "modifications": "Kept the tractor hierarchy and wheel nodes, removed its duplicate trailer, and replaced Basis textures with material colours for the OIP loader. Cab is parked.",
+      "validation": "Embedded cab geometry resolves in GLTFLoader. Vehicle is parked at the open dock."
+    },
+    {
+      "assetName": "3D Assets hand pallet truck",
+      "sourcePage": "https://3dassets.dev/assets/parcel-depot-and-sorting-hall-parcel-depot-and-sorting-cdf2cc74",
+      "originalDownloadUrl": "https://cdn.3dassets.dev/assets/34811/v1/model.glb",
+      "license": "CC0-1.0",
+      "licenseFile": "assets/robotics/licenses/CC0-1.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 0.658,
+        "y": 1.27,
+        "z": 1.935
+      },
+      "originalFile": "assets/robotics/source/fork.glb",
+      "sha256": "e5bfb6a2c20de58df3be03195ad8be56218f3e09720171f65fde95016fa7e94c",
+      "packages": [
+        "hytek.asrs-stacker"
+      ],
+      "modifications": "Extracted the tine geometry only. Fitted it to the OIP telescopic fork link with two narrow collision tines. Authored the aisle travel, cross travel, lift, fork expansion, and five linked telescope stages.",
+      "validation": "Independent OIP fixture confirmed pickup, transport, release and rack occupancy for a loaded tote. Physical sweep reached all 120 addresses."
+    },
+    {
+      "assetName": "3D Assets open bulk storage bin",
+      "sourcePage": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-logi-6991eacb",
+      "originalDownloadUrl": "https://cdn.3dassets.dev/assets/26374/v1/model.glb",
+      "license": "CC0-1.0",
+      "licenseFile": "assets/robotics/licenses/CC0-1.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 1.4,
+        "y": 0.8,
+        "z": 1.2
+      },
+      "originalFile": "assets/robotics/source/bulk.glb",
+      "sha256": "0c11ad2d1aa9c3ad45f79becd4d6ba4ac2b1fca166c97cc6017c58e1d89fe336",
+      "packages": [
+        "hytek.assisted-bulk-bin"
+      ],
+      "modifications": "Fitted the bin shell around the physical indexing floor and funnel. Retained the moving surface, collision guides, contents zone and accessible-product beam.",
+      "validation": "Independent gantry fixture verified bin count and pickup presentation. Integrated routing tests exercise all three powered bins."
+    },
+    {
+      "assetName": "3D Assets warehouse pallet rack",
+      "sourcePage": "https://3dassets.dev/assets/factory-conveyor-network-factory-conveyor-network-logi-48a6b6d0",
+      "originalDownloadUrl": "https://cdn.3dassets.dev/assets/26383/v1/model.glb",
+      "license": "CC0-1.0",
+      "licenseFile": "assets/robotics/licenses/CC0-1.0.txt",
+      "originalFormat": "GLB",
+      "convertedFormat": "GLB embedded in OIP manifest",
+      "originalDimensionsMeters": {
+        "x": 2.8,
+        "y": 2.7,
+        "z": 1
+      },
+      "originalFile": "assets/robotics/source/rack.glb",
+      "sha256": "a47a7e66e1c07b40a7bcf7b8804a0523ed7be106eb2ca0114b74d9b4ffee3e87",
+      "packages": [
+        "hytek.storage-rack"
+      ],
+      "modifications": "Used the source steel frame, adapted to the end frames on the parameter-driven rack. Preserved the bay pitch, native colliders, shelf spacing and address signs.",
+      "validation": "Rack slot geometry accepted a loaded 0.60 m tote with a maximum-height 0.57 m carton at all 120 addresses in the physical reachability fixture."
+    }
+  ],
+  "screened": [
+    {
+      "assetName": "Robonix XYZ plotter",
+      "sourcePage": "https://packages.robonix.ai/robots/robonix.robot.hdu.cartesian/",
+      "selectionResult": "Descriptive URDF models a 180 by 150 mm pen plotter; it lacks warehouse-scale travel and gripping."
+    },
+    {
+      "assetName": "warebots",
+      "sourcePage": "https://github.com/niteshjha08/warebots",
+      "selectionResult": "GitHub license metadata did not identify a redistribution license for the models."
+    },
+    {
+      "assetName": "Delta-Robot",
+      "sourcePage": "https://github.com/RikisuT/Delta-Robot",
+      "selectionResult": "Repository declares GPL-3.0. The optional delta handler was outside the implemented flow."
+    },
+    {
+      "assetName": "Epson robot ROS 2",
+      "sourcePage": "https://github.com/Epson-Robots/epson-robot-ros2",
+      "selectionResult": "Repository declares Apache-2.0. The optional SCARA orienter was outside the implemented flow."
+    },
+    {
+      "assetName": "work-r-labs robotics models",
+      "sourcePage": "https://github.com/work-r-labs/robots",
+      "selectionResult": "MIT repository targets Isaac Sim. The selected architecture uses OIP motion and collision parts, so no Isaac Sim USD was imported."
+    },
+    {
+      "assetName": "stacker-crane",
+      "sourcePage": "https://github.com/noorjax/stacker-crane",
+      "selectionResult": "Repository provides a Java simulation artifact and no explicit reusable equipment-geometry license was identified."
+    },
+    {
+      "assetName": "Robot Descriptions",
+      "sourcePage": "https://robotdescriptions.com/",
+      "selectionResult": "The index points to separate model licenses. The selected warehouse assets came from directly licensed downloads."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "name": "Thirty authored products through sorting and storage",
+  "duration": 1100,
+  "inputs": [
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "checks": [
+    {
+      "probe": {
+        "count": {}
+      },
+      "equals": 60,
+      "always": true
+    },
+    {
+      "probe": {
+        "count": {
+          "zone": {
+            "min": [
+              -3.4,
+              -0.03,
+              -23.58
+            ],
+            "max": [
+              -1.12,
+              0.5,
+              -20.35
+            ]
+          }
+        }
+      },
+      "equals": 30,
+      "at": 0.1
+    },
+    {
+      "tag": "FaultCode",
+      "always": true,
+      "equals": 0
+    },
+    {
+      "tag": "StoredProducts",
+      "eventually": true,
+      "equals": 30
+    },
+    {
+      "tag": "TruckEmpty",
+      "equals": true,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "RunComplete",
+      "equals": true,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "SmallSorted",
+      "equals": 6,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "MediumSorted",
+      "equals": 12,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "LargeSorted",
+      "equals": 12,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "probe": {
+        "count": {
+          "zone": {
+            "min": [
+              8.99,
+              0.79,
+              -13.22
+            ],
+            "max": [
+              17.85,
+              3.1,
+              -3.85
+            ]
+          }
+        }
+      },
+      "equals": 60,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "LastStoredProduct",
+      "equals": 30,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "OccupiedLocations",
+      "equals": 30,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "probe": {
+        "count": {
+          "zone": {
+            "min": [
+              8.99,
+              1.62,
+              -13.13
+            ],
+            "max": [
+              17.79,
+              2.05,
+              -3.97
+            ]
+          }
+        }
+      },
+      "min": 1,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "probe": {
+        "count": {
+          "zone": {
+            "min": [
+              8.99,
+              2.4,
+              -13.13
+            ],
+            "max": [
+              17.79,
+              2.96,
+              -3.97
+            ]
+          }
+        }
+      },
+      "min": 1,
+      "eventually": true,
+      "from": 925
+    },
+    {
+      "tag": "TotesTransferred",
+      "equals": 30,
+      "eventually": true
+    },
+    {
+      "tag": "RunComplete",
+      "equals": true,
+      "at": 1095
+    }
+  ]
+}

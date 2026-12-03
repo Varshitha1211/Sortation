@@ -1,0 +1,59 @@
+{
+  "id": "sortation.overhead-eye",
+  "name": "Overhead Carton Sensor",
+  "category": "Equipment",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "housing",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            0.1,
+            0.16
+          ]
+        },
+        "offset": [
+          0,
+          0.05,
+          0
+        ],
+        "material": "shell",
+        "collision": "none"
+      },
+      {
+        "name": "beam",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "beam": {
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "range": 0.76
+        }
+      }
+    ],
+    "joints": []
+  },
+  "materials": [
+    {
+      "id": "shell",
+      "color": [
+        0.86,
+        0.33,
+        0.04
+      ],
+      "roughness": 0.43
+    }
+  ]
+}

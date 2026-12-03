@@ -1,0 +1,43 @@
+{
+  "products": [
+    {
+      "shape": "carton",
+      "count": 6,
+      "length": 0.3,
+      "width": 0.3,
+      "height": 0.24,
+      "mass": 2,
+      "color": "#d6ab7e"
+    },
+    {
+      "shape": "carton",
+      "count": 6,
+      "length": 0.34,
+      "width": 0.34,
+      "height": 0.39,
+      "mass": 4,
+      "color": "#bc996f"
+    },
+    {
+      "shape": "carton",
+      "count": 6,
+      "length": 0.37,
+      "width": 0.37,
+      "height": 0.54,
+      "mass": 8,
+      "color": "#d0b08d"
+    },
+    {
+      "shape": "cylinder",
+      "count": 6,
+      "mass": 4.5,
+      "color": "#6092ad"
+    },
+    {
+      "shape": "stepped",
+      "count": 6,
+      "mass": 6,
+      "color": "#aa935d"
+    }
+  ]
+}

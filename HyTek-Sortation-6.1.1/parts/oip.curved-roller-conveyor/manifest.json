@@ -1,0 +1,30 @@
+{
+  "id": "oip.curved-roller-conveyor",
+  "name": "Curved Roller Conveyor",
+  "category": "Equipment",
+  "geometry": {
+    "kind": "drawn",
+    "bounds": {
+      "length": 2.434,
+      "width": 2.434,
+      "top": 0.17
+    },
+    "conveys": true
+  },
+  "materials": [],
+  "conveyor": {
+    "bed": "arc",
+    "surface": "roller",
+    "speedParam": "speed",
+    "frictionParam": "friction",
+    "reverseParam": "reverse",
+    "endRollerInset": 0.0375
+  },
+  "origin": {
+    "app": "v2:53092:1vln5gyl1l3"
+  },
+  "sdk": {
+    "level": 23,
+    "of": "v2:53092:1vln5gyl1l3"
+  }
+}

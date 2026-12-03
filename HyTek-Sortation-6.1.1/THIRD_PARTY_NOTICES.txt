@@ -1,0 +1,38 @@
+Open Industry Project
+
+The OIP packages in parts/oip.* and the rack behavior adapted in parts/hytek.storage-rack come from Open Industry Project.
+https://github.com/Open-Industry-Project/Open-Industry-Project/tree/76cfe2c630348d6ffd2062b9a001f662ac3bec95
+
+The MIT License (MIT)
+
+Copyright (c) 2024-present, Automation Standard LLC and Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+External geometry
+
+"Gantry Pick and Place" by vinish.dev, licensed CC BY 4.0.
+Source https://vinish.dev/free-3d-models/conveyors-and-factory-line#gantry-pick-and-place
+Licence https://creativecommons.org/licenses/by/4.0/
+The geometry was cut into components, resized and adapted for the Cartesian gantry and storage tote.
+
+The other imported GLBs from 3D Assets and tevy are distributed under CC0 1.0.
+See asset-sources.json for original download URLs, asset checksums and component
+adaptations. The upstream licence texts are in assets/robotics/licenses/.

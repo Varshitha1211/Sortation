@@ -1,0 +1,647 @@
+{
+  "id": "hytek.dock-loader",
+  "name": "Telescopic dock unloading robot",
+  "category": "HyTek Custom Robotics",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "post00",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            2.72,
+            0.16
+          ]
+        },
+        "offset": [
+          -1.4,
+          1.36,
+          -0.37
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "post01",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            2.72,
+            0.16
+          ]
+        },
+        "offset": [
+          -1.4,
+          1.36,
+          1.37
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "rail0",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.19,
+            0.16,
+            1.7400000000000002
+          ]
+        },
+        "offset": [
+          -1.4,
+          2.72,
+          0.5
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "post10",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            2.72,
+            0.16
+          ]
+        },
+        "offset": [
+          1.4,
+          1.36,
+          -0.37
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "post11",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            2.72,
+            0.16
+          ]
+        },
+        "offset": [
+          1.4,
+          1.36,
+          1.37
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "rail1",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.19,
+            0.16,
+            1.7400000000000002
+          ]
+        },
+        "offset": [
+          1.4,
+          2.72,
+          0.5
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "travel",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "crossbeam",
+        "shape": {
+          "kind": "box",
+          "size": [
+            2.8,
+            0.2,
+            0.22
+          ]
+        },
+        "offset": [
+          0.0,
+          2.72,
+          0
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "travel"
+      },
+      {
+        "name": "cross",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "travel"
+      },
+      {
+        "name": "carriage",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.42,
+            0.17,
+            0.39
+          ]
+        },
+        "offset": [
+          0,
+          2.56,
+          0
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none",
+        "parent": "cross"
+      },
+      {
+        "name": "mast",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.14,
+            2.3800000000000003,
+            0.18
+          ]
+        },
+        "offset": [
+          0,
+          1.4100000000000001,
+          0
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none",
+        "parent": "cross"
+      },
+      {
+        "name": "lift",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "cross"
+      },
+      {
+        "name": "slide",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.33,
+            0.28,
+            0.36
+          ]
+        },
+        "offset": [
+          0,
+          0.19,
+          0
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "extension",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "lift"
+      },
+      {
+        "name": "vacuumPlate",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.2,
+            0.041,
+            0.2
+          ]
+        },
+        "offset": [
+          0,
+          0.025,
+          0
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none",
+        "parent": "extension"
+      },
+      {
+        "name": "gripLight",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.07,
+            0.035,
+            0.05
+          ]
+        },
+        "offset": [
+          0,
+          0.062,
+          0.025
+        ],
+        "lamps": [
+          {
+            "name": "vacuumLamp",
+            "emissive": [
+              0.2,
+              0.85,
+              0.35
+            ],
+            "offColor": [
+              0.13,
+              0.18,
+              0.16
+            ]
+          }
+        ],
+        "collision": "none",
+        "parent": "extension"
+      },
+      {
+        "name": "cup",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": {
+          "zone": {
+            "size": [
+              0.26,
+              0.64,
+              0.26
+            ]
+          }
+        },
+        "parent": "extension"
+      },
+      {
+        "name": "range",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0.016,
+          0
+        ],
+        "beam": {
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "range": 1.45
+        },
+        "parent": "extension"
+      },
+      {
+        "name": "telescope1",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.14300000000000002,
+            0.101,
+            0.99
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          0.06
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope2",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.126,
+            0.08700000000000001,
+            0.99
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          0.06
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope3",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.109,
+            0.07300000000000001,
+            0.99
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          0.06
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope4",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.092,
+            0.059000000000000004,
+            0.99
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          0.06
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope5",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.075,
+            0.045,
+            0.99
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          0.06
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "lift"
+      }
+    ],
+    "joints": [
+      {
+        "name": "travel",
+        "link": "travel",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 0.02,
+        "servo": {
+          "maxVelocity": 3.8,
+          "maxAccel": 6
+        }
+      },
+      {
+        "name": "cross",
+        "link": "cross",
+        "type": "prismatic",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "min": -1.12,
+        "max": 1.12,
+        "servo": {
+          "maxVelocity": 2.7,
+          "maxAccel": 7
+        }
+      },
+      {
+        "name": "lift",
+        "link": "lift",
+        "type": "prismatic",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "min": 0.075,
+        "max": 1.94,
+        "servo": {
+          "maxVelocity": 1.55,
+          "maxAccel": 7
+        },
+        "rest": {
+          "param": "homeHeight"
+        }
+      },
+      {
+        "name": "extension",
+        "link": "extension",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": -4.15,
+        "max": 1.2,
+        "servo": {
+          "maxVelocity": 2.75,
+          "maxAccel": 6
+        }
+      },
+      {
+        "name": "telescope1",
+        "link": "telescope1",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": -4.15,
+        "max": 1.2,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.2
+        }
+      },
+      {
+        "name": "telescope2",
+        "link": "telescope2",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": -4.15,
+        "max": 1.2,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.4
+        }
+      },
+      {
+        "name": "telescope3",
+        "link": "telescope3",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": -4.15,
+        "max": 1.2,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.6
+        }
+      },
+      {
+        "name": "telescope4",
+        "link": "telescope4",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": -4.15,
+        "max": 1.2,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.8
+        }
+      },
+      {
+        "name": "telescope5",
+        "link": "telescope5",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": -4.15,
+        "max": 1.2,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 1.0
+        }
+      }
+    ]
+  }
+}

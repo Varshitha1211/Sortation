@@ -1,0 +1,694 @@
+{
+  "id": "hytek.asrs-stacker",
+  "name": "AS/RS telescopic fork stacker",
+  "category": "HyTek Custom Robotics",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "post00",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            4.3,
+            0.16
+          ]
+        },
+        "offset": [
+          0.25,
+          2.15,
+          0.32
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "post01",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            4.3,
+            0.16
+          ]
+        },
+        "offset": [
+          0.25,
+          2.15,
+          12.47
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "rail0",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.19,
+            0.16,
+            12.15
+          ]
+        },
+        "offset": [
+          0.25,
+          4.3,
+          6.3950000000000005
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "post10",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            4.3,
+            0.16
+          ]
+        },
+        "offset": [
+          19.35,
+          2.15,
+          0.32
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "post11",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.16,
+            4.3,
+            0.16
+          ]
+        },
+        "offset": [
+          19.35,
+          2.15,
+          12.47
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "rail1",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.19,
+            0.16,
+            12.15
+          ]
+        },
+        "offset": [
+          19.35,
+          4.3,
+          6.3950000000000005
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none"
+      },
+      {
+        "name": "travel",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "crossbeam",
+        "shape": {
+          "kind": "box",
+          "size": [
+            19.1,
+            0.2,
+            0.22
+          ]
+        },
+        "offset": [
+          9.8,
+          4.3,
+          0
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "travel"
+      },
+      {
+        "name": "cross",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "travel"
+      },
+      {
+        "name": "carriage",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.42,
+            0.17,
+            0.39
+          ]
+        },
+        "offset": [
+          0,
+          4.14,
+          0
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none",
+        "parent": "cross"
+      },
+      {
+        "name": "mast",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.14,
+            3.96,
+            0.18
+          ]
+        },
+        "offset": [
+          0,
+          2.1999999999999997,
+          0
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none",
+        "parent": "cross"
+      },
+      {
+        "name": "lift",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "cross"
+      },
+      {
+        "name": "slide",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.33,
+            0.28,
+            0.36
+          ]
+        },
+        "offset": [
+          0,
+          0.19,
+          0
+        ],
+        "color": [
+          0.13,
+          0.2,
+          0.27
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "extension",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "lift"
+      },
+      {
+        "name": "gripLight",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.07,
+            0.035,
+            0.05
+          ]
+        },
+        "offset": [
+          0,
+          0.08,
+          -0.23
+        ],
+        "lamps": [
+          {
+            "name": "vacuumLamp",
+            "emissive": [
+              0.2,
+              0.85,
+              0.35
+            ],
+            "offColor": [
+              0.13,
+              0.18,
+              0.16
+            ]
+          }
+        ],
+        "collision": "none",
+        "parent": "extension"
+      },
+      {
+        "name": "telescope1",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.14300000000000002,
+            0.101,
+            0.32
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          -0.025
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope2",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.126,
+            0.08700000000000001,
+            0.32
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          -0.025
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope3",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.109,
+            0.07300000000000001,
+            0.32
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          -0.025
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope4",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.092,
+            0.059000000000000004,
+            0.32
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          -0.025
+        ],
+        "color": [
+          0.47,
+          0.55,
+          0.58
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "telescope5",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.075,
+            0.045,
+            0.32
+          ]
+        },
+        "offset": [
+          0,
+          0.145,
+          -0.025
+        ],
+        "color": [
+          0.8,
+          0.32,
+          0.04
+        ],
+        "collision": "none",
+        "parent": "lift"
+      },
+      {
+        "name": "forks",
+        "shape": {
+          "kind": "mesh",
+          "asset": "fork"
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "collision": "none",
+        "parent": "extension"
+      },
+      {
+        "name": "leftTine",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.054,
+            0.032,
+            0.55
+          ]
+        },
+        "offset": [
+          -0.115,
+          0,
+          -0.055
+        ],
+        "color": [
+          0.21,
+          0.28,
+          0.35
+        ],
+        "parent": "extension",
+        "hidden": true
+      },
+      {
+        "name": "rightTine",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.054,
+            0.032,
+            0.55
+          ]
+        },
+        "offset": [
+          0.115,
+          0,
+          -0.055
+        ],
+        "color": [
+          0.21,
+          0.28,
+          0.35
+        ],
+        "parent": "extension",
+        "hidden": true
+      },
+      {
+        "name": "forkGrip",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          0,
+          0.058,
+          -0.02
+        ],
+        "parent": "extension",
+        "grip": {
+          "zone": {
+            "size": [
+              0.43,
+              0.06,
+              0.46
+            ]
+          },
+          "forks": {
+            "spread": 0.23,
+            "bladeWidth": 0.054,
+            "bladeThickness": 0.032
+          }
+        },
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          0
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "travel",
+        "link": "travel",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0.62,
+        "max": 12.22,
+        "servo": {
+          "maxVelocity": 3.8,
+          "maxAccel": 6
+        },
+        "rest": {
+          "param": "homeTravel"
+        }
+      },
+      {
+        "name": "cross",
+        "link": "cross",
+        "type": "prismatic",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "min": 3.3,
+        "max": 18.9,
+        "servo": {
+          "maxVelocity": 4.5,
+          "maxAccel": 7
+        },
+        "rest": {
+          "param": "homeX"
+        }
+      },
+      {
+        "name": "lift",
+        "link": "lift",
+        "type": "prismatic",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "min": 0.75,
+        "max": 3.92,
+        "servo": {
+          "maxVelocity": 2.6,
+          "maxAccel": 7
+        },
+        "rest": {
+          "param": "homeHeight"
+        }
+      },
+      {
+        "name": "extension",
+        "link": "extension",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 1.15,
+        "servo": {
+          "maxVelocity": 1.35,
+          "maxAccel": 6
+        }
+      },
+      {
+        "name": "telescope1",
+        "link": "telescope1",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 1.15,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.2
+        }
+      },
+      {
+        "name": "telescope2",
+        "link": "telescope2",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 1.15,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.4
+        }
+      },
+      {
+        "name": "telescope3",
+        "link": "telescope3",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 1.15,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.6
+        }
+      },
+      {
+        "name": "telescope4",
+        "link": "telescope4",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 1.15,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 0.8
+        }
+      },
+      {
+        "name": "telescope5",
+        "link": "telescope5",
+        "type": "prismatic",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "min": 0,
+        "max": 1.15,
+        "cosmetic": true,
+        "mimic": {
+          "joint": "extension",
+          "multiplier": 1.0
+        }
+      }
+    ],
+    "bounds": {
+      "length": 19.3,
+      "width": 12.32,
+      "centerX": 9.8,
+      "centerZ": 6.4,
+      "top": 4.41
+    }
+  },
+  "assets": [
+    {
+      "id": "fork",
+      "mime": "model/gltf-binary",
+      "url": "data:model/gltf-binary;base64,Z2xURgIAAADUCgAA2AIAAEpTT057ImFzc2V0Ijp7InZlcnNpb24iOiIyLjAifSwic2NlbmUiOjAsInNjZW5lcyI6W3sibm9kZXMiOlswXX1dLCJub2RlcyI6W3sibmFtZSI6ImZvcmstdGluZXMiLCJtZXNoIjowLCJzY2FsZSI6WzAuNzMsMSwxXX1dLCJtZXNoZXMiOlt7InByaW1pdGl2ZXMiOlt7ImF0dHJpYnV0ZXMiOnsiUE9TSVRJT04iOjAsIk5PUk1BTCI6MX0sIm1hdGVyaWFsIjowfV19XSwibWF0ZXJpYWxzIjpbeyJuYW1lIjoicGFpbnQiLCJwYnJNZXRhbGxpY1JvdWdobmVzcyI6eyJiYXNlQ29sb3JGYWN0b3IiOlswLjU1LDAuNTgsMC42LDFdLCJyb3VnaG5lc3NGYWN0b3IiOjAuNTUsIm1ldGFsbGljRmFjdG9yIjowLjF9LCJkb3VibGVTaWRlZCI6dHJ1ZX1dLCJidWZmZXJzIjpbeyJieXRlTGVuZ3RoIjoyMDE2fV0sImJ1ZmZlclZpZXdzIjpbeyJidWZmZXIiOjAsImJ5dGVMZW5ndGgiOjEwMDgsInRhcmdldCI6MzQ5NjJ9LHsiYnVmZmVyIjowLCJieXRlT2Zmc2V0IjoxMDA4LCJieXRlTGVuZ3RoIjoxMDA4LCJ0YXJnZXQiOjM0OTYyfV0sImFjY2Vzc29ycyI6W3siYnVmZmVyVmlldyI6MCwiY29tcG9uZW50VHlwZSI6NTEyNiwiY291bnQiOjg0LCJ0eXBlIjoiVkVDMyIsIm1pbiI6Wy0wLjE5NSwtMC4wMTcsLTAuMzM1XSwibWF4IjpbMC4xOTUsMC4wMTcsMC4yMjUwMDAwMDAwMDAwMDAwM119LHsiYnVmZmVyVmlldyI6MSwiY29tcG9uZW50VHlwZSI6NTEyNiwiY291bnQiOjg0LCJ0eXBlIjoiVkVDMyJ9XX0gIOAHAABCSU4AFK5HPpZDi7wfhau+D/myPZZDi7wfhau+D/myPftFnzsfhau+FK5HPpZDi7wfhau+D/myPftFnzsfhau+FK5HPvtFnzsfhau+D/myPZZDi7xmZmY+FK5HPpZDi7xmZmY+FK5HPvtFnztmZmY+D/myPZZDi7xmZmY+FK5HPvtFnztmZmY+D/myPftFnztmZmY+FK5HPpZDi7xmZmY+FK5HPpZDi7wfhau+FK5HPvtFnzsfhau+FK5HPpZDi7xmZmY+FK5HPvtFnzsfhau+FK5HPvtFnztmZmY+D/myPZZDi7wfhau+D/myPZZDi7xmZmY+D/myPftFnztmZmY+D/myPZZDi7wfhau+D/myPftFnztmZmY+D/myPftFnzsfhau+FK5HPvtFnzsfhau+D/myPftFnzsfhau+D/myPftFnztmZmY+FK5HPvtFnzsfhau+D/myPftFnztmZmY+FK5HPvtFnztmZmY+FK5HPpZDi7xmZmY+D/myPZZDi7xmZmY+D/myPZZDi7wfhau+FK5HPpZDi7xmZmY+D/myPZZDi7wfhau+FK5HPpZDi7wfhau+D/myPftFnzuDTKC+FK5HPvtFnzuDTKC+FK5HPpZDizyDTKC+D/myPftFnzuDTKC+FK5HPpZDizyDTKC+D/myPZZDizyDTKC+D/myvZZDi7wfhau+FK5HvpZDi7wfhau+FK5HvvtFnzsfhau+D/myvZZDi7wfhau+FK5HvvtFnzsfhau+D/myvftFnzsfhau+FK5HvpZDi7xmZmY+D/myvZZDi7xmZmY+D/myvftFnztmZmY+FK5HvpZDi7xmZmY+D/myvftFnztmZmY+FK5HvvtFnztmZmY+D/myvZZDi7xmZmY+D/myvZZDi7wfhau+D/myvftFnzsfhau+D/myvZZDi7xmZmY+D/myvftFnzsfhau+D/myvftFnztmZmY+FK5HvpZDi7wfhau+FK5HvpZDi7xmZmY+FK5HvvtFnztmZmY+FK5HvpZDi7wfhau+FK5HvvtFnztmZmY+FK5HvvtFnzsfhau+D/myvftFnzsfhau+FK5HvvtFnzsfhau+FK5HvvtFnztmZmY+D/myvftFnzsfhau+FK5HvvtFnztmZmY+D/myvftFnztmZmY+D/myvZZDi7xmZmY+FK5HvpZDi7xmZmY+FK5HvpZDi7wfhau+D/myvZZDi7xmZmY+FK5HvpZDi7wfhau+D/myvZZDi7wfhau+FK5HvvtFnzuDTKC+D/myvftFnzuDTKC+D/myvZZDizyDTKC+FK5HvvtFnzuDTKC+D/myvZZDizyDTKC+FK5HvpZDizyDTKC+AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAIAAAAAAAACAPwAAAIAAAAAAAACAPwAAAIAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAgAAAgL8AAAAAAAAAgAAAgL8AAAAAAAAAgAAAgL8AAAAAAAAAAAAAgL8AAACAAAAAAAAAgL8AAACAAAAAAAAAgL8AAACAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAIAAAAAAAACAPwAAAIAAAAAAAACAPwAAAIAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAgAAAgL8AAAAAAAAAgAAAgL8AAAAAAAAAgAAAgL8AAAAAAAAAAAAAgL8AAACAAAAAAAAAgL8AAACAAAAAAAAAgL8AAACAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/"
+    }
+  ]
+}

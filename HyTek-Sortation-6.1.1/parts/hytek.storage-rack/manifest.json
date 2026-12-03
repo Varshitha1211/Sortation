@@ -1,0 +1,673 @@
+{
+  "id": "hytek.storage-rack",
+  "name": "HyTek tote storage rack",
+  "category": "HyTek Custom Robotics",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "postLF",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.08,
+            6.55,
+            0.08
+          ],
+          "sizeParams": [
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "add": 0.15
+            }
+          ]
+        },
+        "offset": [
+          -2.7,
+          3.275,
+          -0.55
+        ],
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": -0.5
+          },
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "scale": 0.5,
+            "add": 0.075
+          },
+          {
+            "axis": 2,
+            "param": "depth",
+            "scale": -0.5
+          }
+        ],
+        "color": [
+          0.028,
+          0.107,
+          0.314
+        ],
+        "colorParam": "frameColor",
+        "metalness": 0,
+        "roughness": 0.8
+      },
+      {
+        "name": "postLR",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.08,
+            6.55,
+            0.08
+          ],
+          "sizeParams": [
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "add": 0.15
+            }
+          ]
+        },
+        "offset": [
+          -2.7,
+          3.275,
+          0.55
+        ],
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": -0.5
+          },
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "scale": 0.5,
+            "add": 0.075
+          },
+          {
+            "axis": 2,
+            "param": "depth",
+            "scale": 0.5
+          }
+        ],
+        "color": [
+          0.028,
+          0.107,
+          0.314
+        ],
+        "colorParam": "frameColor",
+        "metalness": 0,
+        "roughness": 0.8
+      },
+      {
+        "name": "postRF",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.08,
+            6.55,
+            0.08
+          ],
+          "sizeParams": [
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "add": 0.15
+            }
+          ]
+        },
+        "offset": [
+          2.7,
+          3.275,
+          -0.55
+        ],
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": 0.5
+          },
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "scale": 0.5,
+            "add": 0.075
+          },
+          {
+            "axis": 2,
+            "param": "depth",
+            "scale": -0.5
+          }
+        ],
+        "color": [
+          0.028,
+          0.107,
+          0.314
+        ],
+        "colorParam": "frameColor",
+        "metalness": 0,
+        "roughness": 0.8
+      },
+      {
+        "name": "postRR",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.08,
+            6.55,
+            0.08
+          ],
+          "sizeParams": [
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "add": 0.15
+            }
+          ]
+        },
+        "offset": [
+          2.7,
+          3.275,
+          0.55
+        ],
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": 0.5
+          },
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "scale": 0.5,
+            "add": 0.075
+          },
+          {
+            "axis": 2,
+            "param": "depth",
+            "scale": 0.5
+          }
+        ],
+        "color": [
+          0.028,
+          0.107,
+          0.314
+        ],
+        "colorParam": "frameColor",
+        "metalness": 0,
+        "roughness": 0.8
+      },
+      {
+        "name": "poleGrid",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.08,
+            6.55,
+            0.08
+          ],
+          "sizeParams": [
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "add": 0.15
+            }
+          ]
+        },
+        "offset": [
+          0,
+          3.275,
+          0
+        ],
+        "offsetParams": [
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "scale": 0.5,
+            "add": 0.075
+          }
+        ],
+        "color": [
+          0.028,
+          0.107,
+          0.314
+        ],
+        "colorParam": "frameColor",
+        "metalness": 0,
+        "roughness": 0.8,
+        "collision": "none",
+        "array": {
+          "grid": {
+            "x": {
+              "sizeParam": "length",
+              "pitchParam": "poleInterval",
+              "size": 5.4,
+              "pitch": 2.7
+            },
+            "z": {
+              "sizeParam": "depth",
+              "pitchParam": "depth",
+              "size": 1.1,
+              "pitch": 1.1
+            }
+          }
+        },
+        "showParam": "enableAutoPoles"
+      },
+      {
+        "name": "shelf",
+        "shape": {
+          "kind": "box",
+          "size": [
+            5.4,
+            0.04,
+            1.1
+          ],
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "length",
+              "scale": 1
+            },
+            {
+              "axis": 2,
+              "param": "depth",
+              "scale": 1
+            }
+          ]
+        },
+        "offset": [
+          0,
+          1.6,
+          0
+        ],
+        "offsetParams": [
+          {
+            "axis": 1,
+            "param": "shelfSpacing",
+            "scale": 1
+          }
+        ],
+        "color": [
+          0.275,
+          0.296,
+          0.319
+        ],
+        "colorParam": "shelfColor",
+        "metalness": 0,
+        "roughness": 0.8,
+        "array": {
+          "count": "numShelves",
+          "step": [
+            0,
+            1.6,
+            0
+          ],
+          "stepParams": [
+            {
+              "axis": 1,
+              "param": "shelfSpacing"
+            }
+          ]
+        },
+        "hidden": true
+      },
+      {
+        "name": "beamFront",
+        "shape": {
+          "kind": "box",
+          "size": [
+            5.32,
+            0.12,
+            0.05
+          ],
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "length",
+              "scale": 1,
+              "add": -0.08
+            }
+          ]
+        },
+        "offset": [
+          0,
+          1.57,
+          -0.55
+        ],
+        "offsetParams": [
+          {
+            "axis": 1,
+            "param": "shelfSpacing",
+            "scale": 1,
+            "add": -0.03
+          },
+          {
+            "axis": 2,
+            "param": "depth",
+            "scale": -0.5
+          }
+        ],
+        "color": [
+          0.807,
+          0.147,
+          0.013
+        ],
+        "colorParam": "beamColor",
+        "metalness": 0,
+        "roughness": 0.8,
+        "array": {
+          "count": "numShelves",
+          "step": [
+            0,
+            1.6,
+            0
+          ],
+          "stepParams": [
+            {
+              "axis": 1,
+              "param": "shelfSpacing"
+            }
+          ]
+        }
+      },
+      {
+        "name": "beamBack",
+        "shape": {
+          "kind": "box",
+          "size": [
+            5.32,
+            0.12,
+            0.05
+          ],
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "length",
+              "scale": 1,
+              "add": -0.08
+            }
+          ]
+        },
+        "offset": [
+          0,
+          1.57,
+          0.55
+        ],
+        "offsetParams": [
+          {
+            "axis": 1,
+            "param": "shelfSpacing",
+            "scale": 1,
+            "add": -0.03
+          },
+          {
+            "axis": 2,
+            "param": "depth",
+            "scale": 0.5
+          }
+        ],
+        "color": [
+          0.807,
+          0.147,
+          0.013
+        ],
+        "colorParam": "beamColor",
+        "metalness": 0,
+        "roughness": 0.8,
+        "array": {
+          "count": "numShelves",
+          "step": [
+            0,
+            1.6,
+            0
+          ],
+          "stepParams": [
+            {
+              "axis": 1,
+              "param": "shelfSpacing"
+            }
+          ]
+        }
+      },
+      {
+        "name": "aisleSignL",
+        "shape": {
+          "kind": "label",
+          "textParam": "aisle",
+          "size": [
+            1.1,
+            0.32
+          ],
+          "color": [
+            0.05,
+            0.06,
+            0.09
+          ]
+        },
+        "offset": [
+          -2.77,
+          6.25,
+          0
+        ],
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": -0.5,
+            "add": -0.07
+          },
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "add": -0.15
+          }
+        ],
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          0
+        ]
+      },
+      {
+        "name": "aisleSignR",
+        "shape": {
+          "kind": "label",
+          "textParam": "aisle",
+          "size": [
+            1.1,
+            0.32
+          ],
+          "color": [
+            0.05,
+            0.06,
+            0.09
+          ]
+        },
+        "offset": [
+          2.77,
+          6.25,
+          0
+        ],
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": 0.5,
+            "add": 0.07
+          },
+          {
+            "axis": 1,
+            "param": "numShelves",
+            "mulParam": "shelfSpacing",
+            "add": -0.15
+          }
+        ],
+        "rotation": [
+          0,
+          1.5707963267948966,
+          0
+        ]
+      },
+      {
+        "name": "industrialEndFramel",
+        "shape": {
+          "kind": "mesh",
+          "asset": "sourceUprights",
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "depth",
+              "scale": 0.01,
+              "add": 0.02
+            },
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "scale": 0.37037037037037035,
+              "add": 0.0555556
+            },
+            {
+              "axis": 2,
+              "param": "depth",
+              "scale": 1.0638297872340425
+            }
+          ]
+        },
+        "offset": [
+          -2.66,
+          0,
+          0
+        ],
+        "collision": "none",
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": -0.5,
+            "add": 0.04
+          }
+        ]
+      },
+      {
+        "name": "industrialEndFramer",
+        "shape": {
+          "kind": "mesh",
+          "asset": "sourceUprights",
+          "sizeParams": [
+            {
+              "axis": 0,
+              "param": "depth",
+              "scale": 0.01,
+              "add": 0.02
+            },
+            {
+              "axis": 1,
+              "param": "numShelves",
+              "mulParam": "shelfSpacing",
+              "scale": 0.37037037037037035,
+              "add": 0.0555556
+            },
+            {
+              "axis": 2,
+              "param": "depth",
+              "scale": 1.0638297872340425
+            }
+          ]
+        },
+        "offset": [
+          2.66,
+          0,
+          0
+        ],
+        "collision": "none",
+        "offsetParams": [
+          {
+            "axis": 0,
+            "param": "length",
+            "scale": 0.5,
+            "add": -0.04
+          }
+        ]
+      }
+    ],
+    "joints": [],
+    "bounds": {
+      "length": 5.4,
+      "width": 1.1,
+      "top": 6.550000000000001
+    }
+  },
+  "materials": [
+    {
+      "id": "rackFrame",
+      "color": [
+        0.028,
+        0.107,
+        0.314
+      ],
+      "metalness": 0,
+      "roughness": 0.8
+    },
+    {
+      "id": "rackHardware",
+      "color": [
+        0.05,
+        0.052,
+        0.058
+      ],
+      "metalness": 0.15,
+      "roughness": 0.5
+    },
+    {
+      "id": "rackDeck",
+      "color": [
+        0.275,
+        0.296,
+        0.319
+      ],
+      "metalness": 0.1,
+      "roughness": 0.6
+    },
+    {
+      "id": "rackLabel",
+      "color": [
+        0.82,
+        0.82,
+        0.8
+      ],
+      "metalness": 0,
+      "roughness": 0.7
+    }
+  ],
+  "snap": {
+    "flush": true
+  },
+  "sdk": {
+    "level": 23,
+    "of": "v2:32918:11c0cwb2tvw"
+  },
+  "assets": [
+    {
+      "id": "sourceUprights",
+      "mime": "model/gltf-binary",
+      "url": "data:model/gltf-binary;base64,Z2xURgIAAAC8JgAAYAkAAEpTT057ImFzc2V0Ijp7ImdlbmVyYXRvciI6IjNkYXNzZXRzLmRldiBpbmdlc3QiLCJ2ZXJzaW9uIjoiMi4wIn0sImFjY2Vzc29ycyI6W3sidHlwZSI6IlZFQzMiLCJjb21wb25lbnRUeXBlIjo1MTIyLCJjb3VudCI6MTQ0LCJtYXgiOlszMjc2NywzMjI4NywxMTI0MV0sIm1pbiI6Wy0zMjc2NywtMzIyODcsLTExMjQxXSwibm9ybWFsaXplZCI6dHJ1ZSwiYnVmZmVyVmlldyI6MCwiYnl0ZU9mZnNldCI6MH0seyJ0eXBlIjoiVkVDMyIsImNvbXBvbmVudFR5cGUiOjUxMjIsImNvdW50IjoxNDQsIm5vcm1hbGl6ZWQiOnRydWUsImJ1ZmZlclZpZXciOjAsImJ5dGVPZmZzZXQiOjh9LHsidHlwZSI6IlZFQzMiLCJjb21wb25lbnRUeXBlIjo1MTIyLCJjb3VudCI6MjE2LCJtYXgiOlszMjc2NywyNDU3NCwxMTcwMV0sIm1pbiI6Wy0zMjc2NywtMjQ1NzQsLTExNzAxXSwibm9ybWFsaXplZCI6dHJ1ZSwiYnVmZmVyVmlldyI6MSwiYnl0ZU9mZnNldCI6MH0seyJ0eXBlIjoiVkVDMyIsImNvbXBvbmVudFR5cGUiOjUxMjIsImNvdW50IjoyMTYsIm5vcm1hbGl6ZWQiOnRydWUsImJ1ZmZlclZpZXciOjEsImJ5dGVPZmZzZXQiOjh9LHsidHlwZSI6IlZFQzMiLCJjb21wb25lbnRUeXBlIjo1MTIyLCJjb3VudCI6MTA4LCJtYXgiOlszMjc2NywyNTI4NywxMTEyOV0sIm1pbiI6Wy0zMjc2NywtMjUyODcsLTExMTI5XSwibm9ybWFsaXplZCI6dHJ1ZSwiYnVmZmVyVmlldyI6MiwiYnl0ZU9mZnNldCI6MH0seyJ0eXBlIjoiVkVDMyIsImNvbXBvbmVudFR5cGUiOjUxMjIsImNvdW50IjoxMDgsIm5vcm1hbGl6ZWQiOnRydWUsImJ1ZmZlclZpZXciOjIsImJ5dGVPZmZzZXQiOjh9XSwiYnVmZmVyVmlld3MiOlt7ImJ1ZmZlciI6MCwiYnl0ZU9mZnNldCI6MCwiYnl0ZUxlbmd0aCI6MjMwNCwiYnl0ZVN0cmlkZSI6MTYsInRhcmdldCI6MzQ5NjJ9LHsiYnVmZmVyIjowLCJieXRlT2Zmc2V0IjoyMzA0LCJieXRlTGVuZ3RoIjozNDU2LCJieXRlU3RyaWRlIjoxNiwidGFyZ2V0IjozNDk2Mn0seyJidWZmZXIiOjAsImJ5dGVPZmZzZXQiOjU3NjAsImJ5dGVMZW5ndGgiOjE3MjgsImJ5dGVTdHJpZGUiOjE2LCJ0YXJnZXQiOjM0OTYyfV0sImJ1ZmZlcnMiOlt7ImJ5dGVMZW5ndGgiOjc0ODh9XSwibWF0ZXJpYWxzIjpbeyJuYW1lIjoiZGFyayIsInBick1ldGFsbGljUm91Z2huZXNzIjp7ImJhc2VDb2xvckZhY3RvciI6WzAuMDgsMC4xMiwwLjE1LDFdLCJyb3VnaG5lc3NGYWN0b3IiOjAuNjUsIm1ldGFsbGljRmFjdG9yIjowLjN9fSx7Im5hbWUiOiJvcmFuZ2UiLCJwYnJNZXRhbGxpY1JvdWdobmVzcyI6eyJiYXNlQ29sb3JGYWN0b3IiOlswLjk1LDAuMzcsMC4wNzUsMV0sInJvdWdobmVzc0ZhY3RvciI6MC41NSwibWV0YWxsaWNGYWN0b3IiOjB9fSx7Im5hbWUiOiJzdGVlbCIsInBick1ldGFsbGljUm91Z2huZXNzIjp7ImJhc2VDb2xvckZhY3RvciI6WzAuNDcsMC41NywwLjYxLDFdLCJyb3VnaG5lc3NGYWN0b3IiOjAuNDUsIm1ldGFsbGljRmFjdG9yIjowLjY1fX1dLCJtZXNoZXMiOlt7Im5hbWUiOiJkYXJrIiwicHJpbWl0aXZlcyI6W3siYXR0cmlidXRlcyI6eyJQT1NJVElPTiI6MCwiTk9STUFMIjoxfSwibW9kZSI6NCwibWF0ZXJpYWwiOjB9XX0seyJuYW1lIjoib3JhbmdlIiwicHJpbWl0aXZlcyI6W3siYXR0cmlidXRlcyI6eyJQT1NJVElPTiI6MiwiTk9STUFMIjozfSwibW9kZSI6NCwibWF0ZXJpYWwiOjF9XX0seyJuYW1lIjoic3RlZWwiLCJwcmltaXRpdmVzIjpbeyJhdHRyaWJ1dGVzIjp7IlBPU0lUSU9OIjo0LCJOT1JNQUwiOjV9LCJtb2RlIjo0LCJtYXRlcmlhbCI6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"
+    }
+  ]
+}

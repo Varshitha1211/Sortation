@@ -1,0 +1,28 @@
+{
+  "id": "hytek.cylinder",
+  "name": "Upright cylindrical parcel",
+  "category": "Equipment",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "drum",
+        "shape": {
+          "kind": "cylinder",
+          "radius": 0.17,
+          "height": 0.37
+        },
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "colorParam": "color"
+      }
+    ],
+    "joints": []
+  },
+  "cargo": {
+    "friction": 0.5
+  }
+}

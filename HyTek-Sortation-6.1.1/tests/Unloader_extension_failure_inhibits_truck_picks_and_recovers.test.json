@@ -1,0 +1,74 @@
+{
+  "name": "Unloader extension failure inhibits truck picks and recovers",
+  "duration": 59,
+  "inputs": [
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 8,
+      "tag": "ResetButton",
+      "value": true
+    },
+    {
+      "at": 8.3,
+      "tag": "ResetButton",
+      "value": false
+    },
+    {
+      "at": 9.5,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 9.8,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "faults": [
+    {
+      "at": 0.1,
+      "until": 7.2,
+      "kind": "actuatorDead",
+      "part": "unloading-belt"
+    }
+  ],
+  "checks": [
+    {
+      "tag": "FaultCode",
+      "equals": 9,
+      "eventually": true
+    },
+    {
+      "tag": "DockStage",
+      "equals": 0,
+      "always": true,
+      "from": 2.3,
+      "until": 9
+    },
+    {
+      "tag": "UnloadReady",
+      "equals": true,
+      "eventually": true,
+      "from": 10
+    },
+    {
+      "tag": "FaultCode",
+      "equals": 0,
+      "at": 13
+    },
+    {
+      "tag": "StoredProducts",
+      "min": 1,
+      "eventually": true
+    }
+  ]
+}

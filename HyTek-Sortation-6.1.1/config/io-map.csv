@@ -1,0 +1,156 @@
+PLC variable,Field address / scene tag,IEC type,PLC direction,Device sources,Device consumers,Default / use
+StartButton,%IX0.0,BOOL,Input,START button,,PRD section 9.3
+StopButton,%IX0.1,BOOL,Input,STOP button,,PRD section 9.3
+EStopButton,%IX0.2,BOOL,Input,E-STOP button,,PRD section 9.3
+InductionEye,%IX1.0,BOOL,Input,Induction occupied photo eye,,PRD section 9.3
+ScanRange,%ID20,REAL,Input,Overhead height range sensor,,PRD section 9.3
+GreenLight,%QX0.0,BOOL,Output,,,PRD section 9.3
+RedLight,%QX0.2,BOOL,Output,,,PRD section 9.3
+Diverter1,%QX3.0,BOOL,Output,,Diverter 1 - Small cartons | HyTek live production dashboard,PRD section 9.3
+Diverter2,%QX3.1,BOOL,Output,,Diverter 2 - Medium cartons | HyTek live production dashboard,PRD section 9.3
+L1_BladeCmd,%QX4.0,BOOL,Output,,Lane 1 packing stop | HyTek live production dashboard,PRD section 9.3
+L2_BladeCmd,%QX5.0,BOOL,Output,,Lane 2 packing stop | HyTek live production dashboard,PRD section 9.3
+L3_BladeCmd,%QX6.0,BOOL,Output,,Lane 3 packing stop | HyTek live production dashboard,PRD section 9.3
+ResetButton,ResetButton,BOOL,Input,RESET push button,,
+ScanEye,ScanEye,BOOL,Input,Classification photo eye,,
+Position1,Position1,BOOL,Input,Diverter 1 position eye,,
+Position2,Position2,BOOL,Input,Diverter 2 position eye,,
+PackEye1,PackEye1,BOOL,Input,Lane 1 packing eye,,
+PackEye2,PackEye2,BOOL,Input,Lane 2 packing eye,,
+PackEye3,PackEye3,BOOL,Input,Lane 3 packing eye,,
+MainRunning,MainRunning,BOOL,Input,Main sortation rollers,,
+Diverter1Extended,Diverter1Extended,BOOL,Input,Diverter 1 - Small cartons,,
+Diverter2Extended,Diverter2Extended,BOOL,Input,Diverter 2 - Medium cartons,,
+Blade1Up,Blade1Up,BOOL,Input,Lane 1 packing stop,,
+Blade2Up,Blade2Up,BOOL,Input,Lane 2 packing stop,,
+Blade3Up,Blade3Up,BOOL,Input,Lane 3 packing stop,,
+Blade1Down,Blade1Down,BOOL,Input,Lane 1 packing stop,,
+Blade2Down,Blade2Down,BOOL,Input,Lane 2 packing stop,,
+Blade3Down,Blade3Down,BOOL,Input,Lane 3 packing stop,,
+Bin1Present,Bin1Present,BOOL,Input,Lane 1 bulk collection container,,
+Bin2Present,Bin2Present,BOOL,Input,Lane 2 bulk collection container,,
+Bin3Present,Bin3Present,BOOL,Input,Lane 3 bulk collection container,,
+Bin1Pick,Bin1Pick,BOOL,Input,Lane 1 bulk collection container,,
+Bin2Pick,Bin2Pick,BOOL,Input,Lane 2 bulk collection container,,
+Bin3Pick,Bin3Pick,BOOL,Input,Lane 3 bulk collection container,,
+Bin1Count,Bin1Count,DINT,Input,Lane 1 bulk collection container,,
+Bin2Count,Bin2Count,DINT,Input,Lane 2 bulk collection container,,
+Bin3Count,Bin3Count,DINT,Input,Lane 3 bulk collection container,,
+TruckRemaining,TruckRemaining,DINT,Input,Truck Inventory Zone,,
+ConveyorProducts,ConveyorProducts,DINT,Input,Material On Conveyors,,
+DockArrived,DockArrived,BOOL,Input,Dock telescopic unloader,,
+DockHeld,DockHeld,BOOL,Input,Dock telescopic unloader,,
+DockFault,DockFault,BOOL,Input,Dock telescopic unloader,,
+StoreArrived,StoreArrived,BOOL,Input,Rack aisle stacker crane,,
+StoreHeld,StoreHeld,BOOL,Input,Rack aisle stacker crane,,
+StoreFault,StoreFault,BOOL,Input,Rack aisle stacker crane,,
+DockRange,DockRange,REAL,Input,Dock telescopic unloader,,
+MainVelocityRaw,MainVelocityRaw,REAL,Input,Main sortation rollers,,
+Aisle1Level1,Aisle1Level1,DINT,Input,Aisle 1 bay occupancy,,
+Aisle1Level2,Aisle1Level2,DINT,Input,Aisle 1 bay occupancy,,
+Aisle1Level3,Aisle1Level3,DINT,Input,Aisle 1 bay occupancy,,
+Aisle2Level1,Aisle2Level1,DINT,Input,Aisle 2 bay occupancy,,
+Aisle2Level2,Aisle2Level2,DINT,Input,Aisle 2 bay occupancy,,
+Aisle2Level3,Aisle2Level3,DINT,Input,Aisle 2 bay occupancy,,
+Aisle3Level1,Aisle3Level1,DINT,Input,Aisle 3 bay occupancy,,
+Aisle3Level2,Aisle3Level2,DINT,Input,Aisle 3 bay occupancy,,
+Aisle3Level3,Aisle3Level3,DINT,Input,Aisle 3 bay occupancy,,
+Aisle4Level1,Aisle4Level1,DINT,Input,Aisle 4 bay occupancy,,
+Aisle4Level2,Aisle4Level2,DINT,Input,Aisle 4 bay occupancy,,
+Aisle4Level3,Aisle4Level3,DINT,Input,Aisle 4 bay occupancy,,
+ConveyorAvailable,ConveyorAvailable,BOOL,Input,,,Initial value TRUE
+StoragePermit,StoragePermit,BOOL,Input,,,Initial value TRUE
+SpeedSetting,SpeedSetting,REAL,Input,,,Initial value 1.25
+SmallHeight,SmallHeight,REAL,Input,,,Initial value 0.315
+MediumHeight,MediumHeight,REAL,Input,,,Initial value 0.465
+SmallHold,SmallHold,TIME,Input,,,Initial value T#3s
+MediumHold,MediumHold,TIME,Input,,,Initial value T#5s
+LargeHold,LargeHold,TIME,Input,,,Initial value T#5s
+Capacity1,Capacity1,DINT,Input,,,Initial value 2
+Capacity2,Capacity2,DINT,Input,,,Initial value 2
+Capacity3,Capacity3,DINT,Input,,,Initial value 2
+StatusLight,StatusLight,INT,Output,,Sortation status light,
+OperatorState,OperatorState,INT,Output,,HyTek live production dashboard,
+FaultCode,FaultCode,INT,Output,,HyTek live production dashboard,
+DockStage,DockStage,INT,Output,,HyTek live production dashboard,
+StorageStage,StorageStage,INT,Output,,HyTek live production dashboard,
+RobotProducts,RobotProducts,INT,Output,,HyTek live production dashboard,
+InductedProduct,InductedProduct,INT,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+PickedProduct,PickedProduct,INT,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+LastStoredProduct,LastStoredProduct,INT,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+LastStoredSlot,LastStoredSlot,INT,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+InductionRun,InductionRun,BOOL,Output,,Induction roller table | Induction spacing rollers,
+MainRun,MainRun,BOOL,Output,,Main sortation rollers | Large carton lane - 90? bend | Large carton takeaway rollers,
+LaneRun,LaneRun,BOOL,Output,,Small carton lane | Medium carton lane,
+ContainerRun,ContainerRun,BOOL,Output,,Lane 1 bulk collection container | Lane 2 bulk collection container | Lane 3 bulk collection container,
+Bin1Full,Bin1Full,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+Bin2Full,Bin2Full,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+Bin3Full,Bin3Full,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+RackFull,RackFull,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+TruckEmpty,TruckEmpty,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+RunComplete,RunComplete,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+DockEnable,DockEnable,BOOL,Output,,Dock telescopic unloader,
+StoreEnable,StoreEnable,BOOL,Output,,Rack aisle stacker crane,
+DockGrip,DockGrip,BOOL,Output,,Dock telescopic unloader,
+StoreGrip,StoreGrip,BOOL,Output,,Rack aisle stacker crane,
+DockBusy,DockBusy,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+StoreBusy,StoreBusy,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+DockReady,DockReady,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+StoreReady,StoreReady,BOOL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+DockX,DockX,REAL,Output,,Dock telescopic unloader,
+DockTravel,DockTravel,REAL,Output,,Dock telescopic unloader,
+DockHeight,DockHeight,REAL,Output,,Dock telescopic unloader,
+DockReach,DockReach,REAL,Output,,Dock telescopic unloader,
+StoreX,StoreX,REAL,Output,,Rack aisle stacker crane,
+StoreTravel,StoreTravel,REAL,Output,,Rack aisle stacker crane,
+StoreHeight,StoreHeight,REAL,Output,,Rack aisle stacker crane,
+StoreReach,StoreReach,REAL,Output,,Rack aisle stacker crane,
+HmiScanEye,HmiScanEye,BOOL,Output,,HyTek live production dashboard,
+HmiScanRange,HmiScanRange,REAL,Output,,HyTek live production dashboard,
+HmiActualSpeed,HmiActualSpeed,REAL,Output,,HyTek live production dashboard,
+ConveyorRate,ConveyorRate,REAL,Output,,Induction roller table | Main sortation rollers | Small carton lane | Medium carton lane | Large carton lane - 90? bend | Large carton takeaway rollers | Induction spacing rollers; telescopic unloading belt,
+StorageUtilization,StorageUtilization,REAL,Output,,HyTek live production dashboard,
+Throughput,Throughput,REAL,Output,,HyTek live production dashboard,
+LastRobotSeconds,LastRobotSeconds,REAL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+AverageRobotSeconds,AverageRobotSeconds,REAL,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+InitialLoaded,InitialLoaded,DINT,Output,,HyTek live production dashboard,
+HmiTruck,HmiTruck,DINT,Output,,HyTek live production dashboard,
+HmiConveyor,HmiConveyor,DINT,Output,,HyTek live production dashboard,
+HmiBin1,HmiBin1,DINT,Output,,HyTek live production dashboard,
+HmiBin2,HmiBin2,DINT,Output,,HyTek live production dashboard,
+HmiBin3,HmiBin3,DINT,Output,,HyTek live production dashboard,
+SmallSorted,SmallSorted,DINT,Output,,HyTek live production dashboard,
+MediumSorted,MediumSorted,DINT,Output,,HyTek live production dashboard,
+LargeSorted,LargeSorted,DINT,Output,,HyTek live production dashboard,
+StoredProducts,StoredProducts,DINT,Output,,HyTek live production dashboard,
+OccupiedLocations,OccupiedLocations,DINT,Output,,,"Operator, diagnostic or dashboard value on the PLC Watch"
+Exceptions,Exceptions,DINT,Output,,HyTek live production dashboard,
+TrailerDoorOpen,TrailerDoorOpen,BOOL,Output,,Inbound box trailer,Command rear doors to the load-ready angle
+TrailerReady,TrailerReady,BOOL,Input,Inbound box trailer,,Both driven rear doors are open
+UnloadEnable,UnloadEnable,BOOL,Output,,Telescopic unloading belt,
+UnloadRun,UnloadRun,BOOL,Output,,Telescopic unloading belt,Drive the belt surface
+UnloadDemand,UnloadDemand,REAL,Output,,Telescopic unloading belt,Joint target in metres; upstream extension is negative
+UnloadActual,UnloadActual,REAL,Input,Telescopic unloading belt,,Extension length from home in metres
+UnloadReady,UnloadReady,BOOL,Input,Telescopic unloading belt,,Extension axis at target
+UnloadLoaded,UnloadLoaded,BOOL,Input,Telescopic unloading belt,,Parcel present at the indicated drop position
+UnloadFault,UnloadFault,BOOL,Input,Telescopic unloading belt,,Axis drive or position command invalid
+GantryEnable,GantryEnable,BOOL,Output,,Cartesian XYZ gantry,
+GantryGrip,GantryGrip,BOOL,Output,,Cartesian XYZ gantry,Vacuum command
+GantryHeld,GantryHeld,BOOL,Input,Cartesian XYZ gantry,,OIP grip confirmation
+GantryArrived,GantryArrived,BOOL,Input,Cartesian XYZ gantry,,All three axes at target
+GantryFault,GantryFault,BOOL,Input,Cartesian XYZ gantry,,"Joint limit, motion interlock or servo fault"
+GantryRange,GantryRange,REAL,Input,Cartesian XYZ gantry,,Downward range in metres
+NestIndex,NestIndex,INT,Output,,Storage tote induction controller,"Selected nest, zero-based"
+SecureTote,SecureTote,BOOL,Output,,Storage tote induction controller,Join a confirmed tote and parcel into a unit load
+ToteLoaded,ToteLoaded,BOOL,Input,Storage tote induction controller,,Selected nest has its tote and parcel
+TotesTransferred,TotesTransferred,DINT,Output,,PLC Watch,Completed tote pickups from induction
+GantryX,GantryX,REAL,Output,,Cartesian XYZ gantry,Cross travel demand in metres
+GantryActualX,GantryActualX,REAL,Input,Cartesian XYZ gantry,,Cross travel feedback in metres
+GantryTravel,GantryTravel,REAL,Output,,Cartesian XYZ gantry,Aisle travel demand in metres
+GantryActualZ,GantryActualZ,REAL,Input,Cartesian XYZ gantry,,Aisle travel feedback in metres
+GantryHeight,GantryHeight,REAL,Output,,Cartesian XYZ gantry,Lift demand in metres
+GantryActualY,GantryActualY,REAL,Input,Cartesian XYZ gantry,,Lift feedback in metres
+StoreActualX,StoreActualX,REAL,Input,AS/RS telescopic fork stacker,,Cross travel feedback in metres
+StoreActualZ,StoreActualZ,REAL,Input,AS/RS telescopic fork stacker,,Aisle travel feedback in metres
+StoreActualY,StoreActualY,REAL,Input,AS/RS telescopic fork stacker,,Lift feedback in metres
+StoreActualReach,StoreActualReach,REAL,Input,AS/RS telescopic fork stacker,,Fork extension feedback in metres

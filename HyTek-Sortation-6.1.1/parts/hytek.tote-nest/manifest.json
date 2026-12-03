@@ -1,0 +1,74 @@
+{
+  "id": "hytek.tote-nest",
+  "name": "Storage tote induction nest",
+  "category": "HyTek Custom Robotics",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "standLeft",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.085,
+            0.82,
+            0.5936000000000001
+          ]
+        },
+        "offset": [
+          -0.25439999999999996,
+          -0.41,
+          0
+        ],
+        "color": [
+          0.21,
+          0.28,
+          0.35
+        ]
+      },
+      {
+        "name": "standRight",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.085,
+            0.82,
+            0.5936000000000001
+          ]
+        },
+        "offset": [
+          0.25439999999999996,
+          -0.41,
+          0
+        ],
+        "color": [
+          0.21,
+          0.28,
+          0.35
+        ]
+      },
+      {
+        "name": "lowerBrace",
+        "shape": {
+          "kind": "box",
+          "size": [
+            0.48,
+            0.095,
+            0.13
+          ]
+        },
+        "offset": [
+          0,
+          -0.68,
+          0
+        ],
+        "color": [
+          0.21,
+          0.28,
+          0.35
+        ]
+      }
+    ],
+    "joints": []
+  }
+}

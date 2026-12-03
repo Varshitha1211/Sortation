@@ -1,0 +1,62 @@
+{
+  "name": "Bulk container buffers two products, then releases the waiting carton after collection",
+  "duration": 212,
+  "inputs": [
+    {
+      "at": 0.1,
+      "tag": "StoragePermit",
+      "value": false
+    },
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 153,
+      "tag": "StoragePermit",
+      "value": true
+    }
+  ],
+  "checks": [
+    {
+      "probe": {
+        "count": {}
+      },
+      "equals": 60,
+      "always": true
+    },
+    {
+      "tag": "Bin2Full",
+      "equals": true,
+      "eventually": true
+    },
+    {
+      "tag": "Bin2Count",
+      "max": 2,
+      "always": true
+    },
+    {
+      "tag": "FaultCode",
+      "equals": 0,
+      "always": true
+    },
+    {
+      "tag": "Bin2Full",
+      "equals": false,
+      "eventually": true,
+      "from": 153
+    },
+    {
+      "tag": "MediumSorted",
+      "from": 155,
+      "eventually": true,
+      "min": 3
+    }
+  ]
+}

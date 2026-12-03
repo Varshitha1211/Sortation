@@ -1,0 +1,1091 @@
+{
+  "id": "hytek.tote-induction",
+  "name": "Storage tote induction controller",
+  "category": "HyTek Custom Robotics",
+  "geometry": {
+    "kind": "rig",
+    "links": [
+      {
+        "name": "tote0",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          0.9,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel0",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          1.23,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote1",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          0.9,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel1",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          1.23,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote2",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          0.9,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel2",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          1.23,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote3",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          0.9,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel3",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          1.23,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote4",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          0.9,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel4",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          1.23,
+          2.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote5",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          0.9,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel5",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          1.23,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote6",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          0.9,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel6",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          1.23,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote7",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          0.9,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel7",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          1.23,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote8",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          0.9,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel8",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          1.23,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote9",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          0.9,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel9",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          1.23,
+          4.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote10",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          0.9,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel10",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          1.23,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote11",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          0.9,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel11",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          1.23,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote12",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          0.9,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel12",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          1.23,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote13",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          0.9,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel13",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          1.23,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote14",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          0.9,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel14",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          1.23,
+          5.8
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote15",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          0.9,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel15",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          1.23,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote16",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          0.9,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel16",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          1.23,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote17",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          0.9,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel17",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          1.23,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote18",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          0.9,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel18",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          1.23,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote19",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          0.9,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel19",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          1.23,
+          7.55
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote20",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          0.9,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel20",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          1.23,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote21",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          0.9,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel21",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          1.23,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote22",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          0.9,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel22",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          1.23,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote23",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          0.9,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel23",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          1.23,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote24",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          0.9,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel24",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          1.23,
+          9.3
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote25",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          0.9,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel25",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          3.56,
+          1.23,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote26",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          0.9,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel26",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          4.34,
+          1.23,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote27",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          0.9,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel27",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.12,
+          1.23,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote28",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          0.9,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel28",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          5.9,
+          1.23,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "tote29",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          0.9,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.11,
+            0.49
+          ]
+        }
+      },
+      {
+        "name": "parcel29",
+        "shape": {
+          "kind": "frame"
+        },
+        "offset": [
+          6.68,
+          1.23,
+          11.05
+        ],
+        "zone": {
+          "size": [
+            0.49,
+            0.52,
+            0.49
+          ]
+        }
+      }
+    ],
+    "joints": []
+  }
+}

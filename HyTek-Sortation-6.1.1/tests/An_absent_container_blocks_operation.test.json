@@ -1,0 +1,49 @@
+{
+  "name": "An absent container blocks operation",
+  "duration": 8,
+  "inputs": [
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "faults": [
+    {
+      "at": 0.05,
+      "kind": "sensorStuck",
+      "part": "tote-1",
+      "value": false
+    }
+  ],
+  "checks": [
+    {
+      "tag": "FaultCode",
+      "equals": 7,
+      "eventually": true
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 4,
+      "always": true,
+      "from": 3
+    },
+    {
+      "tag": "MainRun",
+      "equals": false,
+      "always": true,
+      "from": 3
+    },
+    {
+      "tag": "DockEnable",
+      "equals": false,
+      "always": true,
+      "from": 3
+    }
+  ]
+}

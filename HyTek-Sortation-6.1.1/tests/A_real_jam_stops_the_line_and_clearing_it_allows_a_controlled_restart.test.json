@@ -1,0 +1,92 @@
+{
+  "name": "A real jam stops the line and clearing it allows a controlled restart",
+  "duration": 82,
+  "inputs": [
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 29.4,
+      "tag": "ResetButton",
+      "value": true
+    },
+    {
+      "at": 29.72,
+      "tag": "ResetButton",
+      "value": false
+    },
+    {
+      "at": 31,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 31.38,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "faults": [
+    {
+      "at": 8,
+      "until": 26,
+      "kind": "jam",
+      "zone": {
+        "min": [
+          -2.53,
+          1.025,
+          -14.875
+        ],
+        "max": [
+          -1.97,
+          1.6,
+          -14.75
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "tag": "FaultCode",
+      "equals": 4,
+      "eventually": true
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 4,
+      "always": true,
+      "from": 18.2,
+      "until": 27
+    },
+    {
+      "tag": "MainRun",
+      "equals": false,
+      "always": true,
+      "from": 18.2,
+      "until": 27
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 2,
+      "eventually": true,
+      "from": 33
+    },
+    {
+      "tag": "FaultCode",
+      "equals": 0,
+      "at": 48
+    },
+    {
+      "tag": "StoredProducts",
+      "min": 1,
+      "eventually": true
+    }
+  ]
+}

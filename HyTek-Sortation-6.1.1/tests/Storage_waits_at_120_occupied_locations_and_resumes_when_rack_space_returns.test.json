@@ -1,0 +1,200 @@
+{
+  "name": "Storage waits at 120 occupied locations and resumes when rack space returns",
+  "duration": 59.15,
+  "inputs": [
+    {
+      "at": 0.1,
+      "tag": "Aisle1Level1",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle1Level2",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle1Level3",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle2Level1",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle2Level2",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle2Level3",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle3Level1",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle3Level2",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle3Level3",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle4Level1",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle4Level2",
+      "value": 1023
+    },
+    {
+      "at": 0.1,
+      "tag": "Aisle4Level3",
+      "value": 1023
+    },
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle1Level1",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle1Level2",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle1Level3",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle2Level1",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle2Level2",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle2Level3",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle3Level1",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle3Level2",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle3Level3",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle4Level1",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle4Level2",
+      "value": 0
+    },
+    {
+      "at": 36.1,
+      "tag": "Aisle4Level3",
+      "value": 0
+    }
+  ],
+  "checks": [
+    {
+      "tag": "RackFull",
+      "equals": true,
+      "always": true,
+      "from": 1,
+      "until": 36
+    },
+    {
+      "tag": "StoreBusy",
+      "equals": false,
+      "always": true,
+      "from": 1,
+      "until": 36
+    },
+    {
+      "tag": "OccupiedLocations",
+      "equals": 120,
+      "at": 30
+    },
+    {
+      "tag": "RackFull",
+      "equals": false,
+      "eventually": true,
+      "from": 36.2
+    },
+    {
+      "tag": "FaultCode",
+      "equals": 0,
+      "always": true
+    },
+    {
+      "tag": "StoreBusy",
+      "equals": true,
+      "eventually": true,
+      "from": 36.2
+    },
+    {
+      "tag": "StoreHeld",
+      "equals": true,
+      "eventually": true,
+      "from": 36.2
+    },
+    {
+      "probe": {
+        "count": {
+          "zone": {
+            "min": [
+              9.11,
+              0.79,
+              -13.07
+            ],
+            "max": [
+              9.77,
+              1.5,
+              -12.43
+            ]
+          }
+        }
+      },
+      "at": 58.9,
+      "equals": 2
+    }
+  ]
+}

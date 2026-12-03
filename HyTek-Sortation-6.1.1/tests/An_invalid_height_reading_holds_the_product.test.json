@@ -1,0 +1,46 @@
+{
+  "name": "An invalid height reading holds the product",
+  "duration": 20,
+  "inputs": [
+    {
+      "at": 0.1,
+      "tag": "%ID20",
+      "value": 0.76
+    },
+    {
+      "at": 0.25,
+      "tag": "%IX0.0",
+      "value": true
+    },
+    {
+      "at": 0.6,
+      "tag": "%IX0.0",
+      "value": false
+    }
+  ],
+  "checks": [
+    {
+      "tag": "FaultCode",
+      "equals": 3,
+      "eventually": true
+    },
+    {
+      "tag": "OperatorState",
+      "equals": 4,
+      "always": true,
+      "from": 16
+    },
+    {
+      "tag": "MainRun",
+      "equals": false,
+      "always": true,
+      "from": 16
+    },
+    {
+      "tag": "DockEnable",
+      "equals": false,
+      "always": true,
+      "from": 16
+    }
+  ]
+}
